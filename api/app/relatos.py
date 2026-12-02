@@ -50,6 +50,9 @@ def dispositivo_valido(token: str | None) -> bool:
 
 def _url_banco() -> str:
     url = os.environ.get("DATABASE_URL", "").strip()
+    if not url and os.environ.get("RENDER"):
+        # No Render o disco é apagado a cada deploy: um SQLite ali perderia os relatos em silêncio
+        raise RuntimeError("DATABASE_URL não configurada no Render; relatos desativados")
     if not url:
         return "sqlite:///" + os.path.join(os.path.dirname(__file__), "..", "relatos-dev.db")
     # Supabase/Render entregam postgres:// ou postgresql://; o driver é o psycopg 3
