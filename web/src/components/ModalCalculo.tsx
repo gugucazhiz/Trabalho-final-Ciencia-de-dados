@@ -1,29 +1,30 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { CODIGO_DIMENSAO, fmt1, fmtInt, limiteOriginal, NOME_DIMENSAO, nomeUnidade } from "@/lib/ranking";
 import { DIMENSOES, type Componente, type Dimensao, type DocenteDetalhe, type Indicador, type Metadados, type Selo } from "@/lib/tipos";
-import { CLASSE_COR } from "./BarrasDimensao";
+import { Amostra, CLASSE_COR, HACHURA } from "./BarrasDimensao";
+import { numeroEdicao, ordinal } from "./Editorial";
 import { Estrelas } from "./Estrelas";
 import { IconeSaida, IconeX } from "./Icones";
-import { explicacaoFlags, ListaSelos } from "./Selos";
+import { explicacaoFlags, ListaFlags, ListaSelos } from "./Selos";
 
 const DEC2 = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 2, minimumFractionDigits: 2 });
 const DEC3 = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 3 });
 const PCT = new Intl.NumberFormat("pt-BR", { style: "percent", maximumFractionDigits: 0 });
 
 /** Formata um valor do indicador na unidade em que ele faz sentido para quem lê. */
-function valorLegivel(codigo: string, v: number | null): string {
+function valorLegivel(codigo: string, v: number | null, curto = false): string {
   if (v == null || Number.isNaN(v)) return "—";
   switch (codigo) {
-    case "ENS_AVAL": return `${DEC2.format(v)} / 10`;
-    case "ENS_CARGA": return `${fmtInt(v)} h/semestre`;
-    case "PESQ_PROJETOS": return `${fmtInt(v)} projeto${Math.round(v) === 1 ? "" : "s"}`;
-    case "PESQ_IC": return `${fmtInt(v)} orientaç${Math.round(v) === 1 ? "ão" : "ões"}`;
+    case "ENS_AVAL": return curto ? DEC2.format(v) : `${DEC2.format(v)} / 10`;
+    case "ENS_CARGA": return curto ? fmtInt(v) : `${fmtInt(v)} h/sem.`;
+    case "PESQ_PROJETOS": return curto ? fmtInt(v) : `${fmtInt(v)} projeto${Math.round(v) === 1 ? "" : "s"}`;
+    case "PESQ_IC": return curto ? fmtInt(v) : `${fmtInt(v)} orientaç${Math.round(v) === 1 ? "ão" : "ões"}`;
     case "PESQ_GRUPO": return v >= 1 ? "Sim" : "Não";
-    case "EXT_ACOES": return `${fmtInt(v)} pts de ação`;
-    case "EXT_DISCENTES": return `${fmtInt(v)} discentes`;
-    case "DIG_PERFIL": return `${fmtInt(v * 5)} de 5 campos`;
+    case "EXT_ACOES": return curto ? fmtInt(v) : `${fmtInt(v)} pts de ação`;
+    case "EXT_DISCENTES": return curto ? fmtInt(v) : `${fmtInt(v)} discentes`;
+    case "DIG_PERFIL": return curto ? fmtInt(v * 5) : `${fmtInt(v * 5)} de 5 campos`;
     case "DIG_LATTES": return PCT.format(v);
     case "DIG_CANAIS": return v >= 1 ? "Sim" : "Não";
     default: return DEC3.format(v);
@@ -32,11 +33,11 @@ function valorLegivel(codigo: string, v: number | null): string {
 
 const NIVEL: Record<string, string> = {
   UNIDADE: "o próprio departamento",
-  CENTRO: "o centro inteiro (departamento com menos de 5 docentes)",
+  CENTRO: "o centro inteiro (o departamento tem menos de 5 docentes)",
   INSTITUICAO: "toda a UFRN (unidade sem centro identificado ou muito pequena)",
 };
 
-const ROTULO_DENTRO = new Set<Dimensao>(["ensino", "pesquisa", "extensao"]); // branco; digital (amarelo) usa preto
+const ROMANO = ["I", "II", "III"];
 
 export function ModalCalculo({
   siape,
@@ -81,232 +82,265 @@ export function ModalCalculo({
       onClose={onFechar}
       onClick={(e) => { if (e.target === ref.current) ref.current?.close(); }}
       aria-labelledby="titulo-calculo"
-      className="m-auto max-h-[92vh] w-[min(56rem,calc(100vw-1rem))] overflow-hidden rounded-2xl border border-hair bg-surface p-0 text-ink shadow-2xl backdrop:bg-black/50"
+      className="m-auto max-h-[94vh] w-[min(60rem,calc(100vw-1rem))] overflow-hidden border-0 bg-transparent p-0 text-ink backdrop:bg-[#1d1a16]/55"
     >
-      <div className="max-h-[92vh] overflow-y-auto">
-        <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-hair bg-surface px-5 py-4">
+      <div className="moldura m-1 max-h-[calc(94vh-0.5rem)] overflow-y-auto bg-surface">
+        <div className="sticky top-0 z-10 flex items-start justify-between gap-4 bg-surface px-5 pt-5 pb-3 sm:px-8">
           <div className="min-w-0">
-            <p className="text-xs uppercase tracking-wide text-ink-2">Como essa nota foi calculada</p>
-            <h2 id="titulo-calculo" className="truncate text-lg font-semibold">{doc?.nome ?? "Carregando…"}</h2>
+            <p className="maquina text-[12px] tracking-wider uppercase">
+              Como essa nota foi calculada{doc?.posicao_geral ? ` · Nº ${numeroEdicao(doc.posicao_geral)}` : ""}
+            </p>
+            <h2 id="titulo-calculo" className="titulo mt-1 text-[clamp(1.5rem,4vw,2.3rem)] leading-tight font-black">
+              {doc?.nome ?? "Carregando…"}
+            </h2>
             {doc && (
-              <p className="truncate text-sm text-ink-2">
+              <p className="text-[15px] italic text-ink-2">
                 {nomeUnidade(doc.unidade.nome)}{doc.centro.sigla ? ` · ${doc.centro.sigla}` : ""}
               </p>
             )}
           </div>
           <button type="button" autoFocus onClick={() => ref.current?.close()}
-            className="rounded-md p-1.5 text-ink-2 hover:bg-plane focus-visible:outline-2 focus-visible:outline-link" aria-label="Fechar">
+            className="grid h-11 w-11 shrink-0 place-items-center border border-hair hover:bg-ink hover:text-surface" aria-label="Fechar">
             <IconeX width={20} height={20} />
           </button>
         </div>
+        <div className="mx-5 border-t-[3px] border-double border-hair sm:mx-8" />
 
-        {erro && <p className="p-5 text-sm">Não foi possível carregar o detalhe ({erro}).</p>}
-        {!doc && !erro && <div className="grid gap-3 p-5" aria-busy="true">{[1, 2, 3].map((i) => <div key={i} className="h-16 animate-pulse rounded-lg bg-plane" />)}</div>}
+        {erro && <p className="px-8 py-6 text-sm">Não foi possível carregar o detalhe ({erro}).</p>}
+        {!doc && !erro && (
+          <div className="grid gap-3 px-8 py-6" aria-busy="true">
+            {[1, 2, 3].map((i) => <div key={i} className="h-16 animate-pulse bg-surface-2" />)}
+          </div>
+        )}
         {doc && <Conteudo doc={doc} metadados={metadados} indicadores={indicadores} catalogoSelos={catalogoSelos} />}
       </div>
     </dialog>
   );
 }
 
+function TituloParte({ n, id, children }: { n: number; id: string; children: React.ReactNode }) {
+  return (
+    <h3 id={id} className="titulo text-[clamp(1.2rem,2.6vw,1.6rem)] leading-tight font-black uppercase">
+      <span className="text-stamp">{ROMANO[n - 1]}.</span> {children}
+    </h3>
+  );
+}
+
+/** Régua do grupo (p5 → p95) com o losango vermelho onde o valor do docente cai. */
+function Regua({ c, transformacao }: { c: Componente; transformacao: string }) {
+  if (c.grupo_min == null || c.grupo_max == null) return <span className="text-ink-2">—</span>;
+  const lo = c.grupo_min, hi = c.grupo_max;
+  const v = c.valor_tratado;
+  const pos = v == null ? null : hi > lo ? Math.min(1, Math.max(0, (v - lo) / (hi - lo))) : v > lo ? 1 : 0;
+  const rLo = valorLegivel(c.codigo, limiteOriginal(lo, transformacao), true);
+  const rHi = valorLegivel(c.codigo, limiteOriginal(hi, transformacao), true);
+  return (
+    <span className="maquina grid grid-cols-[auto_1fr_auto] items-center gap-1.5 text-[11px] text-ink-2"
+      aria-label={`Faixa do grupo de ${rLo} a ${rHi}`}>
+      <span className="num">{rLo}</span>
+      <span className="relative block h-3" aria-hidden>
+        <span className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-ink" />
+        <span className="absolute top-0 left-0 h-3 w-px bg-ink" />
+        <span className="absolute top-0 right-0 h-3 w-px bg-ink" />
+        {pos != null && (
+          <span className="absolute top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rotate-45 bg-stamp" style={{ left: `${pos * 100}%` }} />
+        )}
+      </span>
+      <span className="num">{rHi}</span>
+    </span>
+  );
+}
+
 function Conteudo({ doc, metadados, indicadores, catalogoSelos }: {
   doc: DocenteDetalhe; metadados: Metadados; indicadores: Map<string, Indicador>; catalogoSelos: Map<string, Selo>;
 }) {
-  const pesos = metadados.metodologia.pesos;
   const pontos = Object.fromEntries(DIMENSOES.map((d) => {
     const n = doc.notas[d];
     return [d, n == null ? null : n * doc.pesos_efetivos[d]];
   })) as Record<Dimensao, number | null>;
-  const redistribuiu = DIMENSOES.some((d) => Math.abs(doc.pesos_efetivos[d] - pesos[d.toUpperCase() as keyof typeof pesos]) > 0.0005);
   const porDim = new Map<Dimensao, Componente[]>();
   for (const c of doc.componentes) {
     const d = CODIGO_DIMENSAO[c.dimensao];
     porDim.set(d, [...(porDim.get(d) ?? []), c]);
   }
   const flags = explicacaoFlags(doc.flags);
+  const bonus = doc.bonus_gestao ?? 0;
+  const th = "rotulo px-3 py-2 text-[11px] font-semibold";
 
   return (
-    <div className="grid gap-6 px-5 py-5">
+    <div className="grid gap-10 px-5 pt-5 pb-8 sm:px-8">
       {/* ---------- placar ---------- */}
-      <section className="grid gap-3 sm:grid-cols-[auto_1fr] sm:items-center">
-        <div>
-          <div className="text-5xl font-semibold leading-none tracking-tight">{fmt1(doc.score)}</div>
-          <div className="mt-1 text-xs text-ink-2">score de 0 a 100</div>
+      <section className="flex flex-wrap items-end gap-x-8 gap-y-3">
+        <p className="flex items-baseline gap-2">
+          <span className="titulo num text-[clamp(3.4rem,9vw,5rem)] leading-[0.85] font-black">{fmt1(doc.score)}</span>
+          <span className="maquina text-[13px]">de 100 pontos</span>
+        </p>
+        <div className="grid gap-1.5">
+          {doc.estrelas != null ? (
+            <>
+              <Estrelas n={doc.estrelas} tamanho={26} />
+              <p className="rotulo text-[13px] font-semibold">
+                {doc.estrelas}★ {doc.classificacao}
+                {doc.posicao_unidade != null && <> · {ordinal(doc.posicao_unidade)} no departamento</>}
+              </p>
+            </>
+          ) : (
+            <p className="carimbo rotulo w-fit px-2 py-0.5 text-[12px] font-semibold">Fora da ordenação · cedido</p>
+          )}
         </div>
-        <div className="grid gap-1.5 sm:justify-items-end">
-          <Estrelas n={doc.estrelas} rotulo={doc.classificacao} />
-          <p className="text-sm text-ink-2">
-            {doc.posicao_geral ? <>{fmtInt(doc.posicao_geral)}º geral · {fmtInt(doc.posicao_unidade)}º no departamento · percentil {fmt1(doc.percentil)}</> : "Fora da ordenação (cedido)"}
-          </p>
-          <p className="text-xs text-ink-2">
-            Confiança da nota: <strong className="text-ink">{doc.confianca != null ? PCT.format(doc.confianca) : "—"}</strong>
-            {" "}(quanta evidência sustenta o número)
-          </p>
-          <ListaSelos codigos={doc.selos} catalogo={catalogoSelos} />
+        <div className="grid gap-1.5">
+          <ListaSelos codigos={doc.selos} catalogo={catalogoSelos} gestao={doc.flags.flag_cargo_gestao} />
+          <ListaFlags flags={doc.flags} />
         </div>
+        <p className="maquina w-full text-[12px] text-ink-2">
+          {doc.posicao_geral ? <>{ordinal(doc.posicao_geral)} posição geral · percentil {fmt1(doc.percentil)} · </> : null}
+          confiança da nota {doc.confianca != null ? PCT.format(doc.confianca) : "—"} (quanta evidência sustenta o número)
+        </p>
       </section>
 
-      {/* ---------- composição ---------- */}
+      {/* ---------- I. composição ---------- */}
       <section aria-labelledby="h-composicao" className="grid gap-3">
-        <h3 id="h-composicao" className="text-sm font-semibold">1. De onde vêm os {fmt1(doc.score)} pontos</h3>
-        <div className="relative h-7 w-full overflow-hidden rounded trilho-neutro" role="img"
-          aria-label={[...DIMENSOES.map((d) => `${NOME_DIMENSAO[d]}: ${pontos[d] == null ? "não se aplica" : `${fmt1(pontos[d])} pontos`}`),
-            ...((doc.bonus_gestao ?? 0) > 0 ? [`Bônus de direção/chefia: ${fmt1(doc.bonus_gestao)} pontos`] : [])].join("; ")}>
-          <div className="flex h-full gap-[2px]">
-            {DIMENSOES.filter((d) => (pontos[d] ?? 0) > 0).map((d) => {
-              const w = pontos[d] as number;
-              return (
-                <div key={d} className={`barra-dado flex h-full items-center rounded px-1.5 ${CLASSE_COR[d]}`} style={{ width: `${w}%` }}
-                  title={`${NOME_DIMENSAO[d]}: ${fmt1(w)} pontos`}>
-                  {w >= 7 && (
-                    <span className={`num text-xs font-semibold ${ROTULO_DENTRO.has(d) ? "text-white" : "text-[#0b0b0b]"}`}>{fmt1(w)}</span>
-                  )}
-                </div>
-              );
-            })}
-            {(doc.bonus_gestao ?? 0) > 0 && (
-              <div className="barra-dado flex h-full items-center rounded bg-neutral-bar px-1.5" style={{ width: `${doc.bonus_gestao}%` }}
-                title={`Bônus de direção/chefia: ${fmt1(doc.bonus_gestao)} pontos`}>
-                {(doc.bonus_gestao ?? 0) >= 7 && <span className="num text-xs font-semibold text-surface">{fmt1(doc.bonus_gestao)}</span>}
-              </div>
+        <TituloParte n={1} id="h-composicao">Composição da nota</TituloParte>
+        <p className="text-[15px] leading-relaxed text-ink-2">
+          Cada dimensão contribui com pontos proporcionais ao seu peso. Dimensão que não se aplica sai da conta e seu peso é
+          redistribuído.
+        </p>
+
+        <div>
+          <div className="trilho flex h-8 w-full" role="img"
+            aria-label={[...DIMENSOES.map((d) => `${NOME_DIMENSAO[d]}: ${pontos[d] == null ? "não se aplica" : `${fmt1(pontos[d])} pontos`}`),
+              ...(bonus > 0 ? [`Bônus de direção/chefia: ${fmt1(bonus)} pontos`] : [])].join("; ")}>
+            {DIMENSOES.filter((d) => (pontos[d] ?? 0) > 0).map((d) => (
+              <div key={d} className={`barra-dado h-full border-r border-hair ${CLASSE_COR[d]} ${HACHURA[d]}`}
+                style={{ width: `${pontos[d]}%` }} title={`${NOME_DIMENSAO[d]}: ${fmt1(pontos[d])} pontos`} />
+            ))}
+            {bonus > 0 && (
+              <div className="barra-dado h-full bg-ink" style={{ width: `${bonus}%` }} title={`Bônus de direção/chefia: ${fmt1(bonus)} pontos`} />
             )}
           </div>
+          <div className="maquina mt-1 flex justify-between text-[11px] text-ink-2" aria-hidden><span>0</span><span>50</span><span>100</span></div>
         </div>
-        <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink-2" aria-label="Legenda">
-          {DIMENSOES.map((d) => (
-            <li key={d} className="inline-flex items-center gap-1.5">
-              <span className={`inline-block h-2.5 w-2.5 rounded-sm ${pontos[d] == null ? "border border-axis" : CLASSE_COR[d]}`} aria-hidden />
-              {NOME_DIMENSAO[d]}{pontos[d] == null ? " (não se aplica)" : ""}
-            </li>
-          ))}
-          {(doc.bonus_gestao ?? 0) > 0 && (
-            <li className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-2.5 rounded-sm bg-neutral-bar" aria-hidden />Bônus de direção/chefia</li>
-          )}
-          <li className="inline-flex items-center gap-1.5"><span className="inline-block h-2.5 w-2.5 rounded-sm trilho-neutro" aria-hidden />até 100</li>
-        </ul>
 
         <div className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <caption className="sr-only">Nota por dimensão, peso e pontos</caption>
-            <thead className="text-left text-xs text-ink-2">
-              <tr className="border-b border-hair">
-                <th className="py-1.5 pr-2 font-medium">Dimensão</th>
-                <th className="py-1.5 pr-2 text-right font-medium">Nota (0–100)</th>
-                <th className="hidden py-1.5 pr-2 text-right font-medium sm:table-cell">Peso</th>
-                <th className="py-1.5 pr-2 text-right font-medium">Peso aplicado</th>
-                <th className="py-1.5 text-right font-medium">Pontos</th>
+          <table className="w-full min-w-[30rem] text-[15px]">
+            <caption className="sr-only">Nota por dimensão, peso efetivo e pontos</caption>
+            <thead>
+              <tr className="border-b-2 border-hair text-left">
+                <th className={th}>Dimensão</th>
+                <th className={`${th} text-center`}>Nota</th>
+                <th className={`${th} text-right`}>Peso efetivo</th>
+                <th className={`${th} text-right`}>Pontos</th>
               </tr>
             </thead>
-            <tbody className="num">
+            <tbody className="maquina num">
               {DIMENSOES.map((d) => (
-                <tr key={d} className="border-b border-hair">
-                  <td className="py-1.5 pr-2"><span className={`mr-2 inline-block h-2.5 w-2.5 rounded-sm ${CLASSE_COR[d]}`} aria-hidden />{NOME_DIMENSAO[d]}</td>
-                  <td className="py-1.5 pr-2 text-right">{doc.notas[d] == null ? <span className="text-ink-2">não se aplica</span> : fmt1(doc.notas[d])}</td>
-                  <td className="hidden py-1.5 pr-2 text-right text-ink-2 sm:table-cell">{PCT.format(pesos[d.toUpperCase() as keyof typeof pesos])}</td>
-                  <td className="py-1.5 pr-2 text-right">{fmt1(doc.pesos_efetivos[d] * 100)}%</td>
-                  <td className="py-1.5 text-right font-medium">{pontos[d] == null ? "—" : fmt1(pontos[d])}</td>
+                <tr key={d} className="border-b border-dotted border-ink-2">
+                  <td className="px-3 py-2.5"><span className="rotulo inline-flex items-center gap-2.5 text-[13px]"><Amostra d={d} className="h-4 w-4" />{NOME_DIMENSAO[d]}</span></td>
+                  <td className="px-3 py-2.5 text-center font-bold">{doc.notas[d] == null ? "n/a" : fmt1(doc.notas[d])}</td>
+                  <td className="px-3 py-2.5 text-right">{doc.notas[d] == null ? "0% (redistribuído)" : `${fmt1(doc.pesos_efetivos[d] * 100)}%`}</td>
+                  <td className="px-3 py-2.5 text-right font-bold">{pontos[d] == null ? "—" : fmt1(pontos[d])}</td>
                 </tr>
               ))}
-              {(doc.bonus_gestao ?? 0) > 0 && (
-                <tr className="border-b border-hair">
-                  <td className="py-1.5 pr-2" colSpan={3}>
-                    <span className="mr-2 inline-block h-2.5 w-2.5 rounded-sm bg-neutral-bar" aria-hidden />
-                    Bônus de direção/chefia (+{fmtInt(metadados.metodologia.bonus_gestao)} pontos, teto 100)
+              <tr className="border-b border-dotted border-ink-2">
+                <td className="rotulo px-3 py-2.5 text-[13px]" colSpan={3}>Nota base</td>
+                <td className="px-3 py-2.5 text-right font-bold">{fmt1(doc.score_base)}</td>
+              </tr>
+              {bonus > 0 && (
+                <tr className="border-b border-dotted border-ink-2">
+                  <td className="rotulo px-3 py-2.5 text-[13px]" colSpan={3}>
+                    Bônus de direção/chefia <span className="normal-case tracking-normal text-ink-2">(+{fmtInt(metadados.metodologia.bonus_gestao)}, teto 100)</span>
                   </td>
-                  <td className="hidden sm:table-cell" />
-                  <td className="py-1.5 text-right font-medium">+{fmt1(doc.bonus_gestao)}</td>
+                  <td className="px-3 py-2.5 text-right font-bold">+{fmt1(bonus)}</td>
                 </tr>
               )}
-              <tr>
-                <td className="py-1.5 pr-2 font-semibold" colSpan={3}>Score</td><td className="hidden sm:table-cell" />
-                <td className="py-1.5 text-right font-semibold">{fmt1(doc.score)}</td>
+              <tr className="border-t-[3px] border-double border-hair">
+                <td className="titulo px-3 py-3 text-lg font-black uppercase" colSpan={3}>Nota final</td>
+                <td className="titulo px-3 py-3 text-right text-xl font-black">{fmt1(doc.score)}</td>
               </tr>
             </tbody>
           </table>
         </div>
-        {redistribuiu && (
-          <p className="rounded-lg bg-plane p-3 text-xs leading-relaxed">
-            <strong>Peso redistribuído.</strong> Uma dimensão sem dado aplicável não vira zero: ela sai da conta,
-            e o peso dela é dividido proporcionalmente entre as outras.
-          </p>
-        )}
       </section>
 
-      {/* ---------- indicadores ---------- */}
-      <section aria-labelledby="h-ind" className="grid gap-4">
-        <div>
-          <h3 id="h-ind" className="text-sm font-semibold">2. Indicadores de cada dimensão</h3>
-          <p className="mt-1 text-xs leading-relaxed text-ink-2">
-            Cada valor é comparado com {NIVEL[doc.normalizacao.nivel]}. A régua vai do percentil 5 (vale 0) ao
-            percentil 95 (vale 100) do grupo: quem fica acima do p95 recebe 100, quem fica abaixo do p5 recebe 0.
-          </p>
-        </div>
-        {DIMENSOES.map((d) => {
-          const comps = porDim.get(d) ?? [];
-          if (!comps.length) return null;
-          return (
-            <div key={d} className="grid gap-1.5">
-              <h4 className="flex items-center gap-2 text-sm font-medium">
-                <span className={`inline-block h-2.5 w-2.5 rounded-sm ${CLASSE_COR[d]}`} aria-hidden />
-                {NOME_DIMENSAO[d]}
-                <span className="font-normal text-ink-2">· nota {doc.notas[d] == null ? "não se aplica" : fmt1(doc.notas[d])}</span>
-              </h4>
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[30rem] text-sm sm:min-w-[40rem]">
-                  <thead className="text-left text-xs text-ink-2">
-                    <tr className="border-b border-hair">
-                      <th className="py-1 pr-2 font-medium">Indicador</th>
-                      <th className="py-1 pr-2 font-medium">Valor</th>
-                      <th className="py-1 pr-2 font-medium">Régua do grupo (p5 → p95)</th>
-                      <th className="py-1 pr-2 text-right font-medium">Normalizado</th>
-                      <th className="hidden py-1 pr-2 text-right font-medium sm:table-cell">Peso na dimensão</th>
-                      <th className="py-1 text-right font-medium">Pontos</th>
+      {/* ---------- II. indicadores ---------- */}
+      <section aria-labelledby="h-ind" className="grid gap-3">
+        <TituloParte n={2} id="h-ind">Indicadores, um a um</TituloParte>
+        <p className="text-[15px] leading-relaxed text-ink-2">
+          Valor bruto, onde ele cai na faixa do grupo (do percentil 5 ao 95, comparando com {NIVEL[doc.normalizacao.nivel]}),
+          a nota normalizada e os pontos que entregou na dimensão.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[42rem] text-[15px]">
+            <caption className="sr-only">Indicadores de cada dimensão</caption>
+            <thead>
+              <tr className="border-b-2 border-hair text-left">
+                <th className={th}>Indicador</th>
+                <th className={`${th} text-right`}>Valor bruto</th>
+                <th className={`${th} w-[30%]`}>Faixa do grupo · p5 → p95</th>
+                <th className={`${th} text-right`}>Nota</th>
+                <th className={`${th} text-right`}>Pontos</th>
+              </tr>
+            </thead>
+            <tbody>
+              {DIMENSOES.map((d) => {
+                const comps = porDim.get(d) ?? [];
+                const naoSeAplica = doc.notas[d] == null;
+                return (
+                  <Fragment key={d}>
+                    <tr className="border-y border-hair bg-surface-2">
+                      <th scope="rowgroup" colSpan={5} className="rotulo px-3 py-1.5 text-left text-[12px] font-semibold">
+                        <span className="inline-flex items-center gap-2"><Amostra d={d} />{NOME_DIMENSAO[d]}</span>
+                        {!naoSeAplica && <span className="ml-3 font-normal normal-case tracking-normal text-ink-2">nota {fmt1(doc.notas[d])}</span>}
+                      </th>
                     </tr>
-                  </thead>
-                  <tbody className="num align-top">
-                    {comps.map((c) => {
+                    {naoSeAplica ? (
+                      <tr className="border-b border-dotted border-ink-2">
+                        <td colSpan={5} className="px-3 py-2.5 text-sm italic text-ink-2">
+                          n/a — {comps.find((c) => c.observacao)?.observacao ?? "sem dado aplicável no período."} A dimensão não se aplica,
+                          não vale zero, e seu peso foi redistribuído.
+                        </td>
+                      </tr>
+                    ) : comps.map((c) => {
                       const ind = indicadores.get(c.codigo);
-                      const t = ind?.transformacao ?? "LINEAR";
                       return (
-                        <tr key={c.codigo} className="border-b border-hair">
-                          <td className="py-1.5 pr-2">
+                        <tr key={c.codigo} className="border-b border-dotted border-ink-2 align-middle">
+                          <td className="px-3 py-2">
                             <span title={ind?.descricao}>{ind?.nome ?? c.codigo}</span>
-                            {c.observacao && <p className="mt-0.5 font-sans text-xs text-ink-2">{c.observacao}</p>}
+                            <span className="maquina ml-1.5 text-[11px] text-ink-2">peso {PCT.format(c.peso_na_dimensao)}</span>
+                            {c.observacao && <p className="mt-0.5 text-xs italic text-ink-2">{c.observacao}</p>}
                           </td>
-                          <td className="py-1.5 pr-2">{valorLegivel(c.codigo, c.valor_bruto)}</td>
-                          <td className="py-1.5 pr-2 text-ink-2">
-                            {c.grupo_min == null ? "—" : `${valorLegivel(c.codigo, limiteOriginal(c.grupo_min, t))} → ${valorLegivel(c.codigo, limiteOriginal(c.grupo_max, t))}`}
-                          </td>
-                          <td className="py-1.5 pr-2 text-right">{c.normalizado == null ? <span className="text-ink-2">n/a</span> : fmt1(c.normalizado)}</td>
-                          <td className="hidden py-1.5 pr-2 text-right text-ink-2 sm:table-cell">{PCT.format(c.peso_na_dimensao)}</td>
-                          <td className="py-1.5 text-right font-medium">{c.pontos == null ? "—" : fmt1(c.pontos)}</td>
+                          <td className="maquina num px-3 py-2 text-right font-bold whitespace-nowrap">{valorLegivel(c.codigo, c.valor_bruto)}</td>
+                          <td className="px-3 py-2"><Regua c={c} transformacao={ind?.transformacao ?? "LINEAR"} /></td>
+                          <td className="maquina num px-3 py-2 text-right">{c.normalizado == null ? <i className="text-ink-2">n/a</i> : fmt1(c.normalizado)}</td>
+                          <td className="maquina num px-3 py-2 text-right font-bold">{c.pontos == null ? "—" : fmt1(c.pontos)}</td>
                         </tr>
                       );
                     })}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          );
-        })}
-        <p className="text-xs text-ink-2">
-          Contagens usam log(1 + x): passar de 0 para 3 pesa mais do que de 20 para 23. A avaliação discente de cada turma
-          é puxada para a média do departamento quanto menor a turma (k = {fmtInt(metadados.metodologia.k_prior)}).
+                  </Fragment>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm italic text-ink-2">
+          Contagens usam log(1 + x): passar de 0 para 3 pesa mais do que de 20 para 23. A avaliação discente de cada turma é
+          puxada para a média do departamento quanto menor a turma (k = {fmtInt(metadados.metodologia.k_prior)}).
         </p>
       </section>
 
-      {/* ---------- contexto ---------- */}
-      <section aria-labelledby="h-ctx" className="grid gap-2">
-        <h3 id="h-ctx" className="text-sm font-semibold">3. Contexto considerado</h3>
-        <ul className="grid gap-1 text-sm">
-          <li>Janela: {metadados.periodos[0]} a {metadados.periodos.at(-1)} ({doc.resumo.semestres_disponiveis} de {metadados.periodos.length} semestres disponíveis para ensino)</li>
-          <li>Turmas: {fmtInt(doc.resumo.turmas)} ({fmtInt(doc.resumo.turmas_avaliadas)} com avaliação, {fmtInt(doc.resumo.discentes_avaliadores)} discentes nessas turmas)</li>
-          {flags.map((f) => <li key={f}>{f}</li>)}
+      {/* ---------- III. contexto ---------- */}
+      <section aria-labelledby="h-ctx" className="grid gap-3">
+        <TituloParte n={3} id="h-ctx">Contexto considerado</TituloParte>
+        <ul className="grid gap-1.5 text-[15px]">
+          <li>— Janela: {metadados.periodos[0]} a {metadados.periodos.at(-1)} ({doc.resumo.semestres_disponiveis} de {metadados.periodos.length} semestres disponíveis para ensino).</li>
+          <li>— Turmas: {fmtInt(doc.resumo.turmas)} ({fmtInt(doc.resumo.turmas_avaliadas)} com avaliação, {fmtInt(doc.resumo.discentes_avaliadores)} discentes nessas turmas).</li>
+          {flags.map((f) => <li key={f}>— {f}</li>)}
         </ul>
-        <div className="flex flex-wrap gap-3 pt-1 text-sm">
-          <a href={doc.url_sigaa} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-link underline">
+        <div className="flex flex-wrap gap-5 pt-1 text-[15px]">
+          <a href={doc.url_sigaa} target="_blank" rel="noreferrer" className="sublinhado inline-flex items-center gap-1">
             Perfil público no SIGAA <IconeSaida width={13} height={13} />
           </a>
-          <a href="/metodologia/" className="text-link underline">Metodologia completa</a>
+          <a href="/metodologia/" className="sublinhado">Metodologia completa</a>
         </div>
       </section>
     </div>

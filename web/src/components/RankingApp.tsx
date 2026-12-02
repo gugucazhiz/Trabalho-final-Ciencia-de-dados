@@ -2,11 +2,12 @@
 
 import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import {
-  FILTROS_PADRAO, filtrar, filtrosDaUrl, opcoesCentros, opcoesUnidades, posicoesNaLista, urlDosFiltros,
+  FILTROS_PADRAO, NOME_DIMENSAO, filtrar, filtrosDaUrl, opcoesCentros, opcoesUnidades, posicoesNaLista, urlDosFiltros,
   type Filtros,
 } from "@/lib/ranking";
 import type { Resumo } from "@/lib/tipos";
 import { CartaoDocente } from "./CartaoDocente";
+import { TituloEntreFiletes } from "./Editorial";
 import { BarraFiltros } from "./Filtros";
 import { ModalCalculo } from "./ModalCalculo";
 import { PainelResumo } from "./PainelResumo";
@@ -66,17 +67,23 @@ export function RankingApp() {
   const centros = useMemo(() => (docentes ? opcoesCentros(docentes) : []), [docentes]);
   const unidades = useMemo(() => (docentes ? opcoesUnidades(docentes, filtros.centro) : []), [docentes, filtros.centro]);
   const catalogoSelos = useMemo(() => new Map((dados?.metadados.selos ?? []).map((s) => [s.codigo, s])), [dados]);
+  // "1ª de 24 no departamento": quantos docentes ordenados há em cada unidade
+  const tamanhoUnidade = useMemo(() => {
+    const m = new Map<number, number>();
+    for (const d of docentes ?? []) if (d.posicao_unidade != null) m.set(d.unidade.id, (m.get(d.unidade.id) ?? 0) + 1);
+    return m;
+  }, [docentes]);
 
   if (erro) {
-    return <p className="rounded-xl border border-hair bg-surface p-6 text-sm">Não foi possível carregar o ranking ({erro}).</p>;
+    return <p className="carimbo bg-surface p-6 text-sm">Não foi possível carregar o ranking ({erro}). Recarregue a página.</p>;
   }
   if (!dados) {
     return (
-      <div className="grid gap-4" aria-busy="true" aria-label="Carregando ranking">
-        <div className="h-40 animate-pulse rounded-xl bg-surface" />
-        <div className="h-14 animate-pulse rounded-xl bg-surface" />
-        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-          {Array.from({ length: 6 }, (_, i) => <div key={i} className="h-64 animate-pulse rounded-xl bg-surface" />)}
+      <div className="grid gap-6" aria-busy="true" aria-label="Carregando ranking">
+        <p className="maquina text-center text-sm text-ink-2">Rodando as prensas… carregando a edição.</p>
+        <div className="h-28 animate-pulse border border-hair bg-surface/60" />
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          {Array.from({ length: 6 }, (_, i) => <div key={i} className="moldura h-80 animate-pulse bg-surface/60" />)}
         </div>
       </div>
     );
@@ -84,16 +91,13 @@ export function RankingApp() {
 
   const m = dados.metadados;
   const visiveis = lista.slice(0, limite);
+  const filtrado = !!(filtros.busca || filtros.centro || filtros.unidade || filtros.etiqueta || filtros.estrelas.length);
   return (
-    <div className="grid gap-4">
-      <p className="text-sm text-ink-2">
-        {m.ciclo} · semestres {m.periodos[0]} a {m.periodos.at(-1)} · metodologia v{m.metodologia.versao}
-        {m.fonte === "simulada" && <strong className="ml-2 text-ink">DADOS SIMULADOS</strong>}
-      </p>
-
+    <div className="grid gap-10">
       <PainelResumo
         lista={lista}
         faixas={m.faixas}
+        filtrado={filtrado}
         estrelasAtivas={filtros.estrelas}
         onAlternarEstrela={(n) =>
           mudar({ estrelas: filtros.estrelas.includes(n) ? filtros.estrelas.filter((e) => e !== n) : [...filtros.estrelas, n] })}
@@ -108,26 +112,41 @@ export function RankingApp() {
         onLimpar={() => mudar(FILTROS_PADRAO)}
       />
 
-      <p className="text-sm text-ink-2" aria-live="polite">
-        {lista.length === 0 ? "Nenhum docente encontrado com esses filtros." : `${lista.length.toLocaleString("pt-BR")} docentes`}
-        {filtros.estrelas.length > 0 && ` · ${[...filtros.estrelas].sort().reverse().join(", ")} estrelas`}
-      </p>
+      <section aria-labelledby="docentes" className="grid gap-6">
+        <TituloEntreFiletes
+          id="docentes"
+          titulo={`Os docentes · por ${filtros.ordenar === "score" ? "nota geral" : NOME_DIMENSAO[filtros.ordenar]}`}
+          legenda={
+            lista.length === 0
+              ? "Nenhum docente encontrado com esses filtros."
+              : `${lista.length.toLocaleString("pt-BR")} docentes${filtros.estrelas.length > 0 ? ` · ${[...filtros.estrelas].sort().reverse().join(", ")} estrelas` : ""}.`
+          }
+        />
 
-      <ol className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-        {visiveis.map((d) => (
-          <li key={d.siape} className="contents">
-            <CartaoDocente d={d} ordenar={filtros.ordenar} posicaoLista={posicoes.get(d.siape)}
-              catalogoSelos={catalogoSelos} onAbrir={abrir} />
-          </li>
-        ))}
-      </ol>
+        <ol className="grid gap-x-6 gap-y-8 md:grid-cols-2 xl:grid-cols-3">
+          {visiveis.map((d) => (
+            <li key={d.siape} className="contents">
+              <CartaoDocente d={d} ordenar={filtros.ordenar} posicaoLista={posicoes.get(d.siape)}
+                tamanhoDepartamento={tamanhoUnidade.get(d.unidade.id)} catalogoSelos={catalogoSelos} onAbrir={abrir} />
+            </li>
+          ))}
+        </ol>
 
-      {lista.length > limite && (
-        <button type="button" onClick={() => setLimite((l) => l + PAGINA)}
-          className="mx-auto rounded-md border border-hair bg-surface px-4 py-2 text-sm hover:bg-plane">
-          Mostrar mais ({(lista.length - limite).toLocaleString("pt-BR")} restantes)
-        </button>
-      )}
+        {lista.length > 0 && (
+          <div className="grid justify-items-center gap-2 pt-2">
+            {lista.length > limite && (
+              <button type="button" onClick={() => setLimite((l) => l + PAGINA)}
+                className="rotulo bg-ink px-7 py-3 text-[13px] font-semibold tracking-[0.16em] text-surface hover:opacity-90">
+                Mostrar mais
+              </button>
+            )}
+            <p className="text-sm italic">
+              {lista.length > limite ? "Continua na próxima página · " : "Fim da edição · "}
+              exibindo {visiveis.length.toLocaleString("pt-BR")} de {lista.length.toLocaleString("pt-BR")}
+            </p>
+          </div>
+        )}
+      </section>
 
       {aberto && (
         <ModalCalculo key={aberto} siape={aberto} metadados={m} catalogoSelos={catalogoSelos} onFechar={() => abrir(null)} />

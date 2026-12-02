@@ -1,66 +1,82 @@
-import { fmt1, fmtInt, nomeUnidade, NOME_DIMENSAO, type Ordenacao } from "@/lib/ranking";
+import { fmt1, nomeUnidade, NOME_DIMENSAO, type Ordenacao } from "@/lib/ranking";
 import type { Docente, Selo } from "@/lib/tipos";
 import { BarrasDimensao } from "./BarrasDimensao";
-import { Estrelas } from "./Estrelas";
-import { IconeCalculo } from "./Icones";
+import { numeroEdicao, ordinal } from "./Editorial";
+import { Estrelas, RotuloEstrelas } from "./Estrelas";
 import { ListaFlags, ListaSelos } from "./Selos";
 
 export function CartaoDocente({
   d,
   ordenar,
   posicaoLista,
+  tamanhoDepartamento,
   catalogoSelos,
   onAbrir,
 }: {
   d: Docente;
   ordenar: Ordenacao;
   posicaoLista: number | undefined;
+  tamanhoDepartamento: number | undefined;
   catalogoSelos: Map<string, Selo>;
   onAbrir: (siape: string) => void;
 }) {
   const porDimensao = ordenar !== "score";
   const posicao = porDimensao ? posicaoLista : d.posicao_geral;
   return (
-    <article className="flex min-w-0 flex-col gap-3 rounded-xl border border-hair bg-surface p-4 shadow-[0_1px_0_var(--ring)]">
-      <header className="flex items-start gap-3">
-        <div className="min-w-[3.25rem] text-center" aria-label={posicao ? `Posição ${posicao}` : "Sem posição"}>
-          <div className="num text-xl font-semibold leading-none">{posicao ? `${posicao}º` : "—"}</div>
-          <div className="mt-1 text-[11px] leading-tight text-ink-2">
-            {porDimensao ? `em ${NOME_DIMENSAO[ordenar]}` : "geral"}
-          </div>
-        </div>
-        <div className="min-w-0 flex-1">
-          <h3 className="line-clamp-2 text-base font-semibold leading-snug" title={d.nome}>{d.nome}</h3>
-          <p className="line-clamp-2 text-xs text-ink-2" title={nomeUnidade(d.unidade.nome)}>
+    <article className="moldura flex min-w-0 flex-col gap-3 bg-surface px-5 pt-4 pb-5">
+      <header className="grid gap-2.5">
+        {d.elegivel ? (
+          <p className="maquina flex flex-wrap items-baseline justify-between gap-x-3 text-[12px]">
+            <span className="font-bold tracking-wider" aria-label={posicao ? `Posição ${posicao}${porDimensao ? ` em ${NOME_DIMENSAO[ordenar]}` : " geral"}` : "Sem posição"}>
+              Nº {numeroEdicao(posicao)}{porDimensao && <span className="font-normal"> · em {NOME_DIMENSAO[ordenar]}</span>}
+            </span>
+            {d.posicao_unidade != null && (
+              <span className="text-ink-2">
+                {ordinal(d.posicao_unidade)}{tamanhoDepartamento ? ` de ${tamanhoDepartamento}` : ""} no departamento
+              </span>
+            )}
+          </p>
+        ) : (
+          <p className="carimbo rotulo w-fit px-2 py-0.5 text-[11px] font-semibold">Fora da ordenação</p>
+        )}
+        <div className="border-b-[3px] border-double border-hair pb-2.5">
+          <h3 className="titulo line-clamp-2 text-[1.3rem] leading-tight font-bold" title={d.nome}>{d.nome}</h3>
+          <p className="mt-0.5 line-clamp-2 text-[13px] italic text-ink-2" title={nomeUnidade(d.unidade.nome)}>
             {nomeUnidade(d.unidade.nome)}
             {d.centro.sigla ? ` · ${d.centro.sigla}` : ""}
           </p>
-          <div className="mt-1.5"><Estrelas n={d.estrelas} rotulo={d.classificacao} tamanho={14} /></div>
-        </div>
-        <div className="text-right">
-          <div className="text-3xl font-semibold leading-none tracking-tight">{fmt1(d.score)}</div>
-          <div className="mt-1 text-[11px] text-ink-2">de 100</div>
         </div>
       </header>
 
-      <BarrasDimensao notas={d.notas} destaque={porDimensao ? ordenar : null} compacto />
+      <div className="flex items-end justify-between gap-3">
+        <div className="grid gap-1">
+          {d.estrelas != null ? (
+            <>
+              <Estrelas n={d.estrelas} tamanho={19} />
+              <RotuloEstrelas n={d.estrelas} rotulo={d.classificacao} />
+            </>
+          ) : (
+            <p className="maquina max-w-[11rem] text-[12px] leading-snug text-ink-2">Sem estrelas e sem posição no ranking.</p>
+          )}
+        </div>
+        <div className="text-right leading-none">
+          <div className="titulo num text-[3.1rem] font-black tracking-tight">{fmt1(d.score)}</div>
+          <div className="maquina mt-1.5 text-[11px] text-ink-2">de 100 pontos</div>
+        </div>
+      </div>
 
-      <ListaSelos codigos={d.selos} catalogo={catalogoSelos} />
+      <BarrasDimensao notas={d.notas} destaque={porDimensao ? ordenar : null} />
+
+      <ListaSelos codigos={d.selos} catalogo={catalogoSelos} gestao={d.flags.flag_cargo_gestao} />
       <ListaFlags flags={d.flags} />
 
-      <footer className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-hair pt-3">
-        <span className="text-xs text-ink-2">
-          {d.posicao_unidade ? <>{fmtInt(d.posicao_unidade)}º no departamento</> : "Fora da ordenação"}
-        </span>
-        <button
-          type="button"
-          onClick={() => onAbrir(d.siape)}
-          className="inline-flex items-center gap-1.5 rounded-md border border-hair px-2.5 py-1.5 text-xs font-medium hover:bg-plane focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
-        >
-          <IconeCalculo width={14} height={14} />
-          Como essa nota foi calculada
-        </button>
-      </footer>
+      <button
+        type="button"
+        onClick={() => onAbrir(d.siape)}
+        className="rotulo mt-auto border border-hair px-3 py-2.5 text-[11.5px] font-semibold tracking-[0.16em] hover:bg-ink hover:text-surface"
+      >
+        Como essa nota foi calculada <span aria-hidden>→</span>
+      </button>
     </article>
   );
 }

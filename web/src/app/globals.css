@@ -1,87 +1,183 @@
 @import "tailwindcss";
 
 /*
- * Tokens por papel (não por cor). As 4 cores de dimensão são os slots 1–4 da
- * paleta categórica validada (scripts/validate_palette.js: PASS claro e escuro).
- * No claro, laranja/verde-água/amarelo ficam < 3:1 sobre o branco: por isso toda
- * barra leva rótulo de texto visível e o modal tem a tabela com os números.
+ * Sistema visual "Gazeta Acadêmica": papel de jornal, tinta preta e um vermelho de carimbo.
+ * Tokens por papel (não por cor). As 4 cores de dimensão continuam as da paleta categórica
+ * validada para daltonismo; a hachura de gravura é um segundo canal, e toda barra leva
+ * rótulo e número, então a cor nunca carrega a informação sozinha.
  */
 :root {
   color-scheme: light;
-  --plane: #f6f6f4;
-  --surface: #ffffff;
-  --ink: #191919;
-  --ink-2: #5f5f5f;
-  --hair: #e7e7e7;
-  --axis: #c2c2c2;
-  --ring: rgba(11, 11, 11, 0.1);
-  --link: #1757ac;
+  --plane: #e9dfc6;
+  --surface: #f4ecd9;
+  --surface-2: #e6dbbf; /* faixas de tabela, trilhos */
+  --ink: #1d1a16;
+  --ink-2: #54493a;
+  --hair: #1d1a16;
+  --link: #1d1a16;
+  --stamp: #c4001a;
   --s-ensino: #257de0;
   --s-pesquisa: #f47230;
   --s-extensao: #00b894;
   --s-digital: #f2a600;
-  --neutral-bar: #4a4a4a;
-  --good-text: #006c10;
-  --notice-bg: #fff8e6;
-  --notice-ink: #5c4300;
+  --hatch: rgba(29, 26, 22, 0.42);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --plane: #0b0b0b;
-    --surface: #191919;
-    --ink: #efefef;
-    --ink-2: #a3a3a3;
-    --hair: #303030;
-    --axis: #474747;
-    --ring: rgba(255, 255, 255, 0.1);
-    --link: #84b9f3;
+    --plane: #1b1813;
+    --surface: #26221a;
+    --surface-2: #322c21;
+    --ink: #efe6d0;
+    --ink-2: #c4b99f;
+    --hair: #efe6d0;
+    --link: #d8c9a6;
+    --stamp: #e8968a;
     --s-ensino: #338ced;
     --s-pesquisa: #e76624;
     --s-extensao: #00a888;
     --s-digital: #d28e05;
-    --neutral-bar: #bdbdbd;
-    --good-text: #53c556;
-    --notice-bg: #2a2410;
-    --notice-ink: #f3d98b;
+    --hatch: rgba(10, 8, 6, 0.5);
   }
 }
 
 @theme inline {
   --color-plane: var(--plane);
   --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
   --color-ink: var(--ink);
   --color-ink-2: var(--ink-2);
   --color-hair: var(--hair);
-  --color-axis: var(--axis);
   --color-link: var(--link);
+  --color-stamp: var(--stamp);
   --color-ensino: var(--s-ensino);
   --color-pesquisa: var(--s-pesquisa);
   --color-extensao: var(--s-extensao);
   --color-digital: var(--s-digital);
-  --color-neutral-bar: var(--neutral-bar);
-  --color-notice: var(--notice-bg);
-  --color-notice-ink: var(--notice-ink);
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: var(--font-texto), Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-texto), Georgia, "Times New Roman", serif;
+  --font-display: var(--font-titulo), Georgia, serif;
+  --font-versalete: var(--font-titulo-sc), var(--font-titulo), Georgia, serif;
+  --font-rotulo: var(--font-condensada), "Arial Narrow", sans-serif;
+  --font-mono: var(--font-maquina), "Courier New", monospace;
 }
 
 body {
-  background: var(--plane);
+  background-color: var(--plane);
+  /* grão de papel: ruído fractal, quase invisível */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   color: var(--ink);
   font-family: var(--font-sans);
 }
 
 .num {
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
-/* trilho do medidor: passo mais claro da mesma cor */
-.trilho-ensino { background: color-mix(in oklab, var(--s-ensino) 16%, var(--surface)); }
-.trilho-pesquisa { background: color-mix(in oklab, var(--s-pesquisa) 16%, var(--surface)); }
-.trilho-extensao { background: color-mix(in oklab, var(--s-extensao) 16%, var(--surface)); }
-.trilho-digital { background: color-mix(in oklab, var(--s-digital) 16%, var(--surface)); }
-.trilho-neutro { background: color-mix(in oklab, var(--neutral-bar) 12%, var(--surface)); }
+/* ---------- tipografia editorial ---------- */
+.rotulo {
+  font-family: var(--font-rotulo);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.maquina {
+  font-family: var(--font-mono);
+}
+.titulo {
+  font-family: var(--font-display);
+}
+.versalete {
+  font-family: var(--font-versalete);
+}
+
+/* capitular: primeira letra grande ocupando duas linhas */
+.capitular::first-letter {
+  float: left;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 3.1em;
+  line-height: 0.82;
+  margin: 0.06em 0.12em 0 0;
+  color: var(--ink);
+}
+/* "abertura em versalete": as primeiras palavras após a capitular */
+.abertura {
+  font-variant: small-caps;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* ---------- filetes e molduras ---------- */
+.filete-duplo {
+  border-top: 3px double var(--hair);
+}
+.filete-grosso-fino {
+  border-top: 2px solid var(--hair);
+  box-shadow: 0 4px 0 -3px var(--hair);
+  padding-top: 1px;
+}
+.moldura {
+  border: 1px solid var(--hair);
+  outline: 1px solid var(--hair);
+  outline-offset: 3px;
+}
+.carimbo {
+  color: var(--stamp);
+  border: 1px solid var(--stamp);
+  outline: 1px solid var(--stamp);
+  outline-offset: 2px;
+}
+
+/* ---------- hachuras de gravura (segundo canal das dimensões) ---------- */
+.hachura-ensino {
+  background-image: repeating-linear-gradient(135deg, var(--hatch) 0 1px, transparent 1px 4px);
+}
+.hachura-pesquisa {
+  background-image:
+    repeating-linear-gradient(45deg, var(--hatch) 0 1px, transparent 1px 4.5px),
+    repeating-linear-gradient(135deg, var(--hatch) 0 1px, transparent 1px 4.5px);
+}
+.hachura-extensao {
+  background-image: repeating-linear-gradient(0deg, var(--hatch) 0 1px, transparent 1px 3.5px);
+}
+.hachura-digital {
+  background-image: radial-gradient(circle, var(--hatch) 0.9px, transparent 1.2px);
+  background-size: 4px 4px;
+}
+.hachura-vertical {
+  background-image: repeating-linear-gradient(90deg, var(--hatch) 0 1px, transparent 1px 3px);
+}
+
+/* trilho dos medidores: papel com filete de tinta */
+.trilho {
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.trilho-vazio {
+  border: 1px dashed var(--ink-2);
+}
+
+/* lista de leituras: seta ↗ e filete que escurece ao passar o mouse */
+.leitura {
+  border-bottom: 1px solid color-mix(in oklab, var(--hair) 25%, transparent);
+  transition: border-color 150ms ease;
+}
+.leitura:hover,
+.leitura:focus-visible {
+  border-bottom-color: var(--hair);
+}
+
+a.sublinhado {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .anima-largura { transition: width 300ms ease; }
@@ -89,4 +185,8 @@ body {
 
 @media (forced-colors: active) {
   .barra-dado { forced-color-adjust: none; border: 1px solid CanvasText; }
+}
+
+@media print {
+  body { background: white; }
 }
