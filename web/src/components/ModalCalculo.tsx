@@ -84,7 +84,7 @@ export function ModalCalculo({
       aria-labelledby="titulo-calculo"
       className="m-auto max-h-[94vh] w-[min(60rem,calc(100vw-1rem))] overflow-hidden border-0 bg-transparent p-0 text-ink backdrop:bg-[#1d1a16]/55"
     >
-      <div className={`${doc?.estrelas === 5 ? "moldura-ouro" : "moldura"} m-1.5 max-h-[calc(94vh-0.75rem)] overflow-y-auto bg-surface`}>
+      <div className={`${doc?.estrelas === 5 ? "moldura-destaque" : "moldura"} m-1.5 max-h-[calc(94vh-0.75rem)] overflow-y-auto bg-surface`}>
         <div className="sticky top-0 z-10 flex items-start justify-between gap-4 bg-surface px-5 pt-5 pb-3 sm:px-8">
           <div className="min-w-0">
             <p className="maquina text-[12px] tracking-wider uppercase">
@@ -253,7 +253,7 @@ function Conteudo({ doc, metadados, indicadores, catalogoSelos }: {
                   <td className="px-3 py-2.5 text-right font-bold">+{fmt1(bonus)}</td>
                 </tr>
               )}
-              <tr className={`border-t-[3px] border-double ${doc.estrelas === 5 ? "border-ouro" : "border-hair"}`}>
+              <tr className={`border-t-[3px] border-double border-hair`}>
                 <td className="titulo px-3 py-3 text-lg font-black uppercase" colSpan={3}>Nota final</td>
                 <td className="titulo px-3 py-3 text-right text-xl font-black">{fmt1(doc.score)}</td>
               </tr>

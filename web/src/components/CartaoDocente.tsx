@@ -25,7 +25,7 @@ export function CartaoDocente({
   const posicao = porDimensao ? posicaoLista : d.posicao_geral;
   const excelencia = d.estrelas === 5;
   return (
-    <article className={`${excelencia ? "moldura-ouro filete-interno-ouro" : "moldura"} relative flex min-w-0 flex-col gap-3 bg-surface px-5 pt-4 pb-5`}>
+    <article className={`${excelencia ? "moldura-destaque" : "moldura"} relative flex min-w-0 flex-col gap-3 bg-surface px-5 pt-4 pb-5`}>
       {excelencia && (
         <Louro width={30} height={30} className="absolute -top-[19px] left-1/2 -translate-x-1/2 bg-plane px-1 text-ouro" />
       )}

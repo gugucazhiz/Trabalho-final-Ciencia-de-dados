@@ -14,6 +14,8 @@
   --papel: #f4ecd9; /* papel do rodapé (fixo) */
   --ouro: #b08d2e; /* destaque raro: filetes e ornamentos, nunca texto sobre papel */
   --ouro-sobre-tinta: #e0bd55; /* texto dourado sobre blocos em tinta */
+  --anel-destaque: #fffdf8;
+  --hair-suave: rgba(29, 26, 22, 0.18);
   --ink: #1d1a16;
   --ink-2: #54493a;
   --hair: #1d1a16;
@@ -35,6 +37,8 @@
     --papel: #26221a;
     --ouro: #d4af37;
     --ouro-sobre-tinta: #7a5c12;
+    --anel-destaque: #4a4336;
+    --hair-suave: rgba(239, 230, 208, 0.22);
     --ink: #efe6d0;
     --ink-2: #c4b99f;
     --hair: #efe6d0;
@@ -131,15 +135,12 @@ body {
   outline: 1px solid var(--hair);
   outline-offset: 3px;
 }
-/* moldura dourada: só para o destaque máximo (5 estrelas) */
-.moldura-ouro {
-  border: 1px solid var(--ouro);
-  outline: 2px solid var(--ouro);
-  outline-offset: 3px;
-}
-/* terceiro filete, por dentro: só nos cartões (no modal o cabeçalho fixo o cobriria) */
-.filete-interno-ouro {
-  box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px var(--ouro);
+/* destaque máximo (5 estrelas): filete de tinta e um anel externo em branco suave */
+.moldura-destaque {
+  border: 1px solid var(--hair);
+  outline: 4px solid var(--anel-destaque);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px var(--hair-suave);
 }
 .carimbo {
   color: var(--stamp);
