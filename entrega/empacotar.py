@@ -57,8 +57,10 @@ def projeto(ciclo: str) -> Path:
     base = "ranking-docentes-projeto"
     with zipfile.ZipFile(alvo, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         n = 0
-        for pasta in ("etl", "web", "sql", "docs"):
-            n += adicionar_arvore(z, RAIZ / pasta, f"{base}/{pasta}")
+        for pasta in ("api", "etl", "web", "sql", "docs"):
+            n += adicionar_arvore(z, RAIZ / pasta, f"{base}/{pasta}", ignorar_dirs=IGNORAR_DIRS | {".venv"})
+        z.write(RAIZ / "render.yaml", f"{base}/render.yaml")
+        n += 1
         # web/public/data é gerado pelo ETL (npm run sync-data)
         for nome in z.namelist():
             assert "/public/data/" not in nome, nome

@@ -11,6 +11,8 @@ Não repasse para fora do grupo.
 | `etl/` | Pipeline Python: download do dados.ufrn.br, ligação de identidades, indicadores, score, curadoria. Ver `etl/README.md` |
 | `etl/curadoria/` | Decisões de vínculo já tomadas (manuais e confirmadas pelo SIGAA). **Versionar e não apagar** |
 | `web/` | Site Next.js. Ver `web/README.md` |
+| `api/` | API REST (FastAPI, somente leitura) sobre o ranking público. Ver `api/README.md` |
+| `render.yaml` | Deploy no Render da API e do site estático (New → Blueprint) |
 | `data/raw/real/sigaa_perfis/` | Cache dos perfis públicos do SIGAA (só os campos de transparência). Evita repetir uma coleta de ~1 h |
 
 ## Do zero ao site rodando
@@ -31,6 +33,16 @@ npm run dev                            # http://localhost:3000
 ```
 
 Sem internet, `python -m ranking_etl.pipeline --fonte simulada` roda tudo com dados fictícios.
+
+## Publicar um ciclo novo (API e site no Render)
+
+```bash
+python api/sincronizar_dados.py        # copia o ranking do ciclo mais recente para api/dados/
+git add api/dados && git commit -m "dados: ciclo <AAAAP>" && git push
+```
+
+O Render publica a API e o site de novo a partir desse arquivo. A pasta `data/` e `etl/curadoria/`
+não vão para o Git (têm SIAPEs): a curadoria circula entre o grupo pelo zip do projeto.
 
 ## Fluxo de curadoria
 

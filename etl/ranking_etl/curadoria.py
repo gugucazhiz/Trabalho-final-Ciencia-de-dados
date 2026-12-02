@@ -334,8 +334,8 @@ def escrever_planilha(rev: pd.DataFrame, universo: pd.DataFrame, dim_u: pd.DataF
         c.alignment = Alignment(wrap_text=True, vertical="top")
     ex_ini = len(textos) + 1
     ex_cab = ["Nome informado", "Candidato 1", "Decisão", "SIAPE (se Outro)", "Justificativa", "Revisado por"]
-    ex_val = ["RAIMUNDO NONATO BEZERA JUNIOR",
-              "Raimundo Nonato Bezerra Junior · SIAPE 1100058 · Departamento de Bioquímica (CCS) · nome 98% igual",
+    ex_val = ["JOAO EXEMPLO DA SILVA JUNIOR",
+              "João Exemplo da Silva Júnior · SIAPE 0000000 · Departamento de Exemplo (CCS) · nome 98% igual",
               "Candidato 1", "", "Erro de digitação no sobrenome; mesma unidade", "Maria (DPI)"]
     for j, (h, v) in enumerate(zip(ex_cab, ex_val), 1):
         hc = leia.cell(row=ex_ini, column=j, value=h)

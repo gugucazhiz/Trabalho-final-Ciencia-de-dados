@@ -1,4 +1,5 @@
 services:
+  # API REST (FastAPI) sobre api/dados/ranking_publico.json.gz
   - type: web
     name: ranking-docentes-ufrn-api
     runtime: python
@@ -12,3 +13,14 @@ services:
         value: 3.13.5
       - key: CORS_ORIGINS
         value: "*"
+
+  # Site estático (Next.js export). Sem data/ no Git, o prebuild gera public/data
+  # a partir do mesmo api/dados/ranking_publico.json.gz que a API serve.
+  - type: web
+    name: ranking-docentes-ufrn
+    runtime: static
+    buildCommand: cd web && npm ci && npm run build
+    staticPublishPath: web/out
+    envVars:
+      - key: NODE_VERSION
+        value: 20.19.2
