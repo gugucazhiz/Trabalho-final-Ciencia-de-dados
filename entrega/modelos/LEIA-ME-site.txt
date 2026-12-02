@@ -1,0 +1,34 @@
+RANKING DOS DOCENTES DA UFRN - SITE (versão para visualizar)
+=============================================================
+
+Ciclo: 2025.2 (semestres 2023.1 a 2025.2) - metodologia v1.1.0
+Material de uso interno do grupo. Contém nomes reais de servidores (dados públicos):
+não repasse para fora do grupo antes de combinarmos a publicação.
+
+
+COMO ABRIR
+----------
+O site precisa ser aberto por um pequeno servidor local. Dar duplo clique no
+index.html NÃO funciona, porque o navegador bloqueia a leitura dos dados.
+
+Windows:
+  1. Descompacte o zip numa pasta.
+  2. Dê duplo clique em "abrir-site-windows.bat".
+  3. O navegador abre em http://localhost:8000 (se não abrir, digite o endereço).
+  4. Para encerrar, feche a janela preta do terminal.
+
+Mac / Linux:
+  1. Descompacte o zip.
+  2. No terminal, dentro da pasta:  sh abrir-site-mac-linux.sh
+  3. Abra http://localhost:8000
+
+Os dois scripts precisam do Python 3 instalado (python.org). Alternativa com
+Node.js: dentro da pasta "site", rode  npx serve  e abra o endereço que aparecer.
+
+
+O QUE OLHAR
+-----------
+- Ranking: filtros por centro, departamento, ordenação por dimensão e etiquetas
+  (selos e situações: direção/chefia, licença, afastamento, ingresso recente, cedido).
+- Botão "Como essa nota foi calculada" em cada docente: a decomposição completa.
+- "Como calculamos" (no topo): a metodologia, as situações e as limitações.

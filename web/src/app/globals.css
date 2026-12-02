@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/*
+ * Tokens por papel (não por cor). As 4 cores de dimensão são os slots 1–4 da
+ * paleta categórica validada (scripts/validate_palette.js: PASS claro e escuro).
+ * No claro, laranja/verde-água/amarelo ficam < 3:1 sobre o branco: por isso toda
+ * barra leva rótulo de texto visível e o modal tem a tabela com os números.
+ */
+:root {
+  color-scheme: light;
+  --plane: #f6f6f4;
+  --surface: #ffffff;
+  --ink: #191919;
+  --ink-2: #5f5f5f;
+  --hair: #e7e7e7;
+  --axis: #c2c2c2;
+  --ring: rgba(11, 11, 11, 0.1);
+  --link: #1757ac;
+  --s-ensino: #257de0;
+  --s-pesquisa: #f47230;
+  --s-extensao: #00b894;
+  --s-digital: #f2a600;
+  --neutral-bar: #4a4a4a;
+  --good-text: #006c10;
+  --notice-bg: #fff8e6;
+  --notice-ink: #5c4300;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --plane: #0b0b0b;
+    --surface: #191919;
+    --ink: #efefef;
+    --ink-2: #a3a3a3;
+    --hair: #303030;
+    --axis: #474747;
+    --ring: rgba(255, 255, 255, 0.1);
+    --link: #84b9f3;
+    --s-ensino: #338ced;
+    --s-pesquisa: #e76624;
+    --s-extensao: #00a888;
+    --s-digital: #d28e05;
+    --neutral-bar: #bdbdbd;
+    --good-text: #53c556;
+    --notice-bg: #2a2410;
+    --notice-ink: #f3d98b;
+  }
+}
+
+@theme inline {
+  --color-plane: var(--plane);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-hair: var(--hair);
+  --color-axis: var(--axis);
+  --color-link: var(--link);
+  --color-ensino: var(--s-ensino);
+  --color-pesquisa: var(--s-pesquisa);
+  --color-extensao: var(--s-extensao);
+  --color-digital: var(--s-digital);
+  --color-neutral-bar: var(--neutral-bar);
+  --color-notice: var(--notice-bg);
+  --color-notice-ink: var(--notice-ink);
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background: var(--plane);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* trilho do medidor: passo mais claro da mesma cor */
+.trilho-ensino { background: color-mix(in oklab, var(--s-ensino) 16%, var(--surface)); }
+.trilho-pesquisa { background: color-mix(in oklab, var(--s-pesquisa) 16%, var(--surface)); }
+.trilho-extensao { background: color-mix(in oklab, var(--s-extensao) 16%, var(--surface)); }
+.trilho-digital { background: color-mix(in oklab, var(--s-digital) 16%, var(--surface)); }
+.trilho-neutro { background: color-mix(in oklab, var(--neutral-bar) 12%, var(--surface)); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .anima-largura { transition: width 300ms ease; }
+}
+
+@media (forced-colors: active) {
+  .barra-dado { forced-color-adjust: none; border: 1px solid CanvasText; }
+}

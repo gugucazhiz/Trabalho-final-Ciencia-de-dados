@@ -1,0 +1,17 @@
+# Dados (brutos, curados e cache do SIGAA têm SIAPEs) — ficam fora do Git
+/data/
+/etl/curadoria/
+/entrega/*.zip
+*.xlsx
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Web
+/web/node_modules/
+/web/out/
+/web/.next/
+/web/public/data/
+*.tsbuildinfo
