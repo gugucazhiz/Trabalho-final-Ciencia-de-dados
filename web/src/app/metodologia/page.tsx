@@ -178,7 +178,7 @@ export default async function Metodologia() {
         <ol className="grid border-t border-l border-hair sm:grid-cols-2">
           {tratamentos.map((t, i) => (
             <li key={t.t} className={`grid gap-1.5 border-r border-b border-hair p-5 ${i === 0 ? "bg-ink text-surface" : "bg-surface"}`}>
-              <span className="maquina text-[13px] font-bold">{`${String(i + 1).padStart(2, "0")} //`}</span>
+              <span className={`maquina text-[13px] font-bold ${i === 0 ? "text-ouro-tinta" : ""}`}>{`${String(i + 1).padStart(2, "0")} //`}</span>
               <strong className="titulo text-lg leading-snug">{t.t}</strong>
               <p className={`text-[15px] ${i === 0 ? "" : "text-ink-2"}`}>{t.d}</p>
             </li>
@@ -235,7 +235,7 @@ export default async function Metodologia() {
         <dl className="grid gap-3 sm:grid-cols-2">
           {m.selos.map((s) => (
             <div key={s.codigo} className="border border-hair bg-surface px-4 py-3">
-              <dt className="rotulo text-[12px] font-semibold"><span aria-hidden>◆ </span>{s.nome}</dt>
+              <dt className="rotulo text-[12px] font-semibold"><span aria-hidden className="text-ouro">◆ </span>{s.nome}</dt>
               <dd className="mt-1 text-sm text-ink-2">{s.criterio}</dd>
             </div>
           ))}

@@ -14,7 +14,7 @@ export default async function Home() {
         </h1>
         <p className="text-sm italic">“Cada nota abre a fórmula inteira”, prometem os estudantes que fazem o ranking.</p>
         <figure className="m-0 mt-2">
-          <div className="border border-hair bg-surface/60 px-2 pt-3">
+          <div className="border border-hair bg-surface px-2 pt-3">
             <Templo className="mx-auto block h-auto w-full max-w-4xl" />
           </div>
           <figcaption className="mt-2 text-xs italic">
@@ -51,7 +51,7 @@ export default async function Home() {
               <p className="font-semibold italic">Quem faz</p>
               <p>Estudantes de graduação da UFRN, para a comunidade universitária. Correções são bem-vindas.</p>
             </div>
-            <SeloEstudantes tamanho={92} className="text-ink" />
+            <SeloEstudantes tamanho={92} className="text-ouro" />
           </div>
         </div>
 
@@ -64,8 +64,8 @@ export default async function Home() {
                 “Toda nota tem um botão: como essa nota foi calculada. Clique e confira a conta.”
               </p>
               <div className="mt-4 flex flex-wrap justify-center gap-2">
-                <Link href="/metodologia/" className="bg-ink px-3.5 py-2 text-sm text-surface hover:opacity-90">Como calculamos</Link>
-                <Link href="/metodologia/#fontes" className="bg-ink px-3.5 py-2 text-sm text-surface hover:opacity-90">Fontes</Link>
+                <Link href="/metodologia/" className="bg-ink px-3.5 py-2 text-sm text-ouro-tinta hover:opacity-90">Como calculamos</Link>
+                <Link href="/metodologia/#fontes" className="bg-ink px-3.5 py-2 text-sm text-ouro-tinta hover:opacity-90">Fontes</Link>
               </div>
             </div>
           </div>

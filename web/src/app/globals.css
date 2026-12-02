@@ -9,8 +9,11 @@
 :root {
   color-scheme: light;
   --plane: #e9dfc6;
-  --surface: #f4ecd9;
-  --surface-2: #e6dbbf; /* faixas de tabela, trilhos */
+  --surface: #fbf7ee; /* cartões, modal, campos: papel quase branco */
+  --surface-2: #ece3cb; /* faixas de tabela, trilhos */
+  --papel: #f4ecd9; /* papel do rodapé (fixo) */
+  --ouro: #b08d2e; /* destaque raro: filetes e ornamentos, nunca texto sobre papel */
+  --ouro-sobre-tinta: #e0bd55; /* texto dourado sobre blocos em tinta */
   --ink: #1d1a16;
   --ink-2: #54493a;
   --hair: #1d1a16;
@@ -29,6 +32,9 @@
     --plane: #1b1813;
     --surface: #26221a;
     --surface-2: #322c21;
+    --papel: #26221a;
+    --ouro: #d4af37;
+    --ouro-sobre-tinta: #7a5c12;
     --ink: #efe6d0;
     --ink-2: #c4b99f;
     --hair: #efe6d0;
@@ -51,6 +57,9 @@
   --color-hair: var(--hair);
   --color-link: var(--link);
   --color-stamp: var(--stamp);
+  --color-papel: var(--papel);
+  --color-ouro: var(--ouro);
+  --color-ouro-tinta: var(--ouro-sobre-tinta);
   --color-ensino: var(--s-ensino);
   --color-pesquisa: var(--s-pesquisa);
   --color-extensao: var(--s-extensao);
@@ -121,6 +130,16 @@ body {
   border: 1px solid var(--hair);
   outline: 1px solid var(--hair);
   outline-offset: 3px;
+}
+/* moldura dourada: só para o destaque máximo (5 estrelas) */
+.moldura-ouro {
+  border: 1px solid var(--ouro);
+  outline: 2px solid var(--ouro);
+  outline-offset: 3px;
+}
+/* terceiro filete, por dentro: só nos cartões (no modal o cabeçalho fixo o cobriria) */
+.filete-interno-ouro {
+  box-shadow: inset 0 0 0 3px var(--surface), inset 0 0 0 4px var(--ouro);
 }
 .carimbo {
   color: var(--stamp);

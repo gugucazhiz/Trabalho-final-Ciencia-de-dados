@@ -136,7 +136,7 @@ export function RankingApp() {
           <div className="grid justify-items-center gap-2 pt-2">
             {lista.length > limite && (
               <button type="button" onClick={() => setLimite((l) => l + PAGINA)}
-                className="rotulo bg-ink px-7 py-3 text-[13px] font-semibold tracking-[0.16em] text-surface hover:opacity-90">
+                className="rotulo bg-ink px-7 py-3 text-[13px] font-semibold tracking-[0.16em] text-ouro-tinta hover:opacity-90">
                 Mostrar mais
               </button>
             )}

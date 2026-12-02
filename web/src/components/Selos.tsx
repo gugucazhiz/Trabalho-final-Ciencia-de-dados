@@ -11,7 +11,7 @@ export function ListaSelos({ codigos, catalogo, gestao = false }: { codigos: str
         return (
           <li key={c} title={selo?.criterio}
             className="rotulo inline-flex items-center gap-1.5 border border-hair px-2 py-0.5 text-[10.5px] font-semibold">
-            <span aria-hidden>◆</span>{selo?.nome ?? c}
+            <span aria-hidden className="text-ouro">◆</span>{selo?.nome ?? c}
           </li>
         );
       })}

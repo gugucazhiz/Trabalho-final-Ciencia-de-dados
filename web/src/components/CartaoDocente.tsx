@@ -3,6 +3,7 @@ import type { Docente, Selo } from "@/lib/tipos";
 import { BarrasDimensao } from "./BarrasDimensao";
 import { numeroEdicao, ordinal } from "./Editorial";
 import { Estrelas, RotuloEstrelas } from "./Estrelas";
+import { Louro } from "./Gravuras";
 import { ListaFlags, ListaSelos } from "./Selos";
 
 export function CartaoDocente({
@@ -22,8 +23,12 @@ export function CartaoDocente({
 }) {
   const porDimensao = ordenar !== "score";
   const posicao = porDimensao ? posicaoLista : d.posicao_geral;
+  const excelencia = d.estrelas === 5;
   return (
-    <article className="moldura flex min-w-0 flex-col gap-3 bg-surface px-5 pt-4 pb-5">
+    <article className={`${excelencia ? "moldura-ouro filete-interno-ouro" : "moldura"} relative flex min-w-0 flex-col gap-3 bg-surface px-5 pt-4 pb-5`}>
+      {excelencia && (
+        <Louro width={30} height={30} className="absolute -top-[19px] left-1/2 -translate-x-1/2 bg-plane px-1 text-ouro" />
+      )}
       <header className="grid gap-2.5">
         {d.elegivel ? (
           <p className="maquina flex flex-wrap items-baseline justify-between gap-x-3 text-[12px]">

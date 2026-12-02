@@ -16,7 +16,7 @@ export function Navegacao() {
   const atual = usePathname();
   const normal = atual.endsWith("/") ? atual : `${atual}/`;
   return (
-    <nav aria-label="Principal" className="filete-grosso-fino border-b-[3px] border-double border-hair">
+    <nav aria-label="Principal" className="filete-grosso-fino border-b-[3px] border-double border-ouro">
       <ul className="flex flex-wrap justify-center gap-x-1 gap-y-0 py-1.5">
         {ITENS.map((i) => {
           const ativo = i.rota != null && normal === i.rota;

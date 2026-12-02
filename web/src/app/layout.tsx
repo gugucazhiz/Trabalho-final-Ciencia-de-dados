@@ -40,7 +40,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
 
         <header className="mx-auto w-full max-w-6xl px-4 pt-6 text-center">
           <p className="rotulo inline-flex items-center gap-2 text-sm font-semibold tracking-[0.14em]">
-            <Capelo width={22} height={22} /> Por estudantes, para estudantes
+            <Capelo width={22} height={22} className="text-ouro" /> Por estudantes, para estudantes
           </p>
           <Link href="/" className="block">
             <p className="versalete mt-1 text-[clamp(2.6rem,9vw,5.6rem)] leading-[0.95] font-black text-stamp">
@@ -80,9 +80,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           <div className="text-ink">
             <FaixaGravura className="mx-auto block h-14 w-full max-w-6xl" />
           </div>
-          <div className="bg-ink text-surface">
+          <div className="bg-ink text-papel">
             <div className="mx-auto max-w-6xl px-4 py-6">
-              <div className="grid items-center gap-4 border border-surface/70 px-5 py-4 outline outline-1 outline-offset-[3px] outline-surface/70 sm:grid-cols-[auto_1fr_auto]">
+              <div className="grid items-center gap-4 border border-papel/70 px-5 py-4 outline outline-1 outline-offset-[3px] outline-papel/70 sm:grid-cols-[auto_1fr_auto]">
                 <p className="versalete text-xl font-black">Gazeta dos Docentes</p>
                 <p className="text-center text-sm italic leading-relaxed">
                   Feito por estudantes, para estudantes universitários. Sem vínculo oficial com a UFRN; não é avaliação de mérito.
