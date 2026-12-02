@@ -1,0 +1,966 @@
+tipo_identificador;valores;candidato;siape;similaridade;encontrados;total;resultado;evidencia;data
+ID_DOCENTE_SIGAA;5763244;1;4274978;1.0;27;27;CONFIRMADO;27 de 27 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763244;2;1950333;0.683;9;27;INCONCLUSIVO;9 de 27 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763985;1;1419295;1.0;19;19;CONFIRMADO;19 de 19 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763985;2;1804208;0.621;0;19;CONTRADITO;0 de 19 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763985;3;6349507;0.607;0;19;CONTRADITO;0 de 19 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763259;1;3785206;1.0;9;9;CONFIRMADO;9 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763612;1;2015161;1.0;17;17;CONFIRMADO;17 de 17 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763612;2;2171955;0.6;14;17;INCONCLUSIVO;14 de 17 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763484;1;4364701;1.0;9;9;CONFIRMADO;9 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763484;2;2413537;0.634;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763484;3;1168362;0.6;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764091;1;4097670;1.0;5;5;CONFIRMADO;5 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764091;2;1148696;0.675;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764091;3;1258693;0.647;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763118;1;2144582;1.0;23;23;CONFIRMADO;23 de 23 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824576,91824687,91828291,91828508,91828674,91832472,91833746,91833907;1;2553737;1.0;8;8;CONFIRMADO;8 de 8 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763238;1;2285110;1.0;19;19;CONFIRMADO;19 de 19 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763238;2;2553991;0.605;0;19;CONTRADITO;0 de 19 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764570;1;1475072;1.0;7;7;CONFIRMADO;7 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763548;1;2154712;1.0;6;6;CONFIRMADO;6 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762709;1;1291982;1.0;6;6;CONFIRMADO;6 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762709;2;2193700;0.721;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762709;3;2371256;0.677;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763647;1;2277375;1.0;10;10;CONFIRMADO;10 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763647;2;3217181;0.8;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763647;3;4857233;0.764;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763841;1;3185026;1.0;2;2;CONFIRMADO;2 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763841;2;2585217;0.727;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763082;1;4401667;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764050;1;5914281;1.0;13;13;CONFIRMADO;13 de 13 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763547;1;2095274;1.0;3;3;CONFIRMADO;3 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763547;2;1552847;0.696;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763537;1;4029919;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763537;2;2121895;0.667;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763537;3;1320409;0.643;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763553;1;4097670;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763553;2;1148696;0.675;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763553;3;1258693;0.647;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827387,91829578,91830965;1;2207229;1.0;3;3;CONFIRMADO;3 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763531;1;3365512;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823460,91827392;1;2200719;1.0;2;2;CONFIRMADO;2 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762834;1;5998072;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762834;2;1746037;0.62;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762834;3;2930455;0.6;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763392;1;3365512;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830066,91832241;1;2492886;0.871;2;2;CONFIRMADO;2 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22962;1;4149590;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ACAO_EXTENSAO;91823290,91825746;1;9350627;1.0;2;2;CONFIRMADO;2 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762276;1;1269624;1.0;6;6;CONFIRMADO;6 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762276;2;1169246;0.6;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762276;3;4491742;0.6;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3373909;1;2553737;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5754096;1;4491742;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5763397;1;1714329;0.9;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763397;2;1149536;0.714;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763397;3;1319262;0.698;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762060;1;2000787;1.0;2;2;CONFIRMADO;2 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762060;2;2411793;0.744;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762060;3;1046922;0.625;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763957;1;3081596;1.0;3;3;CONFIRMADO;3 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763957;2;4894925;0.788;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763957;3;1645202;0.717;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763110;1;1346630;0.857;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763110;2;1140906;0.68;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763110;3;1718589;0.653;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763555;1;6346140;0.851;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763555;2;2360824;0.783;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763555;3;1332434;0.739;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ACAO_EXTENSAO;91825347;1;3968582;1.0;1;1;CONFIRMADO;1 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827838;1;3508189;1.0;1;1;CONFIRMADO;1 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91831765;1;3242546;1.0;1;1;CONFIRMADO;1 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5758916;1;2730059;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5758916;2;1837366;0.706;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5758916;3;3524072;0.68;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762772;1;2286085;1.0;3;3;CONFIRMADO;3 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762772;2;1715697;0.655;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762772;3;1958705;0.643;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764001;1;1422960;1.0;4;4;CONFIRMADO;4 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764001;2;3524042;0.644;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764001;3;2578619;0.632;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763397;1;1714329;0.9;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763397;2;1149536;0.714;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763397;3;1319262;0.698;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5752961;1;1746037;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5752961;2;5998072;0.62;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5761555;1;3005981;1.0;1;1;CONFIRMADO;1 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761555;2;347540;0.625;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755181;1;3968582;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ACAO_EXTENSAO;91829035;1;2444410;1.0;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5758555;1;2323056;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5758555;2;1912307;0.652;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5756773;1;2442045;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5759592;1;2585217;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762822;1;3548652;0.85;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762822;2;1320409;0.762;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762822;3;1149536;0.75;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762822;1;3548652;0.85;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762822;2;1320409;0.762;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762822;3;1149536;0.75;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762808;1;4857233;0.75;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762808;2;1040569;0.724;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762808;3;1920333;0.687;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763609;1;3456717;0.847;0;16;CONTRADITO;0 de 16 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763609;2;1960421;0.698;0;16;CONTRADITO;0 de 16 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763609;3;1149558;0.697;0;16;CONTRADITO;0 de 16 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823064,91823164,91823350,91823566,91826069,91827346,91827348,91827368,91827376,91827412,91828520,91829295,91829891,91831176,91831224,91831262,91831341,91832477,91834420;1;3081596;0.721;0;19;CONTRADITO;0 de 19 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823064,91823164,91823350,91823566,91826069,91827346,91827348,91827368,91827376,91827412,91828520,91829295,91829891,91831176,91831224,91831262,91831341,91832477,91834420;2;2177362;0.678;0;19;CONTRADITO;0 de 19 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823064,91823164,91823350,91823566,91826069,91827346,91827348,91827368,91827376,91827412,91828520,91829295,91829891,91831176,91831224,91831262,91831341,91832477,91834420;3;1149521;0.644;0;19;CONTRADITO;0 de 19 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762765;1;2724246;0.651;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763979;1;2930455;0.692;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763979;2;349812;0.667;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763979;3;349801;0.667;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762848;1;1753047;0.682;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762848;2;1187081;0.609;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823332,91826103,91827082,91828309,91828450,91828800,91828998,91829232,91829767,91830098,91830159,91830209,91833400,91833954,91834341,91834503;1;345832;0.679;0;16;CONTRADITO;0 de 16 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823332,91826103,91827082,91828309,91828450,91828800,91828998,91829232,91829767,91830098,91830159,91830209,91833400,91833954,91834341,91834503;2;347564;0.636;0;16;CONTRADITO;0 de 16 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764132;1;2179045;0.677;0;15;CONTRADITO;0 de 15 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763255;1;1356585;0.655;0;18;CONTRADITO;0 de 18 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763255;2;3214164;0.632;0;18;CONTRADITO;0 de 18 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763255;3;1312141;0.61;0;18;CONTRADITO;0 de 18 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763092;1;396864;0.623;0;16;CONTRADITO;0 de 16 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763092;2;1356585;0.615;0;16;CONTRADITO;0 de 16 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824639,91824808,91824824,91824962,91825068,91826634,91826635,91826685,91829815,91830057,91830479,91831286,91832522;1;2488270;0.75;0;13;CONTRADITO;0 de 13 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824639,91824808,91824824,91824962,91825068,91826634,91826635,91826685,91829815,91830057,91830479,91831286,91832522;2;2646069;0.643;0;13;CONTRADITO;0 de 13 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824639,91824808,91824824,91824962,91825068,91826634,91826635,91826685,91829815,91830057,91830479,91831286,91832522;3;1038066;0.632;0;13;CONTRADITO;0 de 13 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91822858,91825946,91826430,91827095,91827477,91829129,91829464,91830693;1;2696495;0.667;0;8;CONTRADITO;0 de 8 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763329;1;2837302;0.6;0;19;CONTRADITO;0 de 19 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763571;1;3420591;0.73;0;20;CONTRADITO;0 de 20 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763571;2;1674285;0.724;0;20;CONTRADITO;0 de 20 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763571;3;2249092;0.677;5;20;INCONCLUSIVO;5 de 20 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763657;1;1221431;0.677;0;22;CONTRADITO;0 de 22 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763657;2;2435863;0.667;0;22;CONTRADITO;0 de 22 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763657;3;1509949;0.603;0;22;CONTRADITO;0 de 22 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762061;1;2199638;0.605;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762768;1;2322239;0.647;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762768;2;1149511;0.6;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763420;1;1859346;0.646;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763420;2;2419223;0.621;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763420;3;2213854;0.613;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763540;1;1509949;0.787;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763540;2;2277375;0.737;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763540;3;1802186;0.724;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764111;1;1670497;0.708;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764111;2;1211424;0.7;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764111;3;1949528;0.643;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823902,91825295,91825446,91826547,91826725,91826746,91828167,91830353,91833079;1;2177445;0.696;0;9;CONTRADITO;0 de 9 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823902,91825295,91825446,91826547,91826725,91826746,91828167,91830353,91833079;2;1803589;0.682;0;9;CONTRADITO;0 de 9 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823902,91825295,91825446,91826547,91826725,91826746,91828167,91830353,91833079;3;1088512;0.667;0;9;CONTRADITO;0 de 9 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824864,91824874,91825002,91825110,91825239,91825240,91825287,91825296,91828718;1;2322190;0.696;0;9;CONTRADITO;0 de 9 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824864,91824874,91825002,91825110,91825239,91825240,91825287,91825296,91828718;2;2330102;0.605;0;9;CONTRADITO;0 de 9 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763556;1;1755074;0.667;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763556;2;3214164;0.64;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763556;3;1356585;0.625;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762281;1;2885547;0.625;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762281;2;1803907;0.622;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762281;3;1213158;0.615;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763226;1;4195701;0.739;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763226;2;349089;0.739;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763226;3;2293655;0.735;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759199;1;1759924;0.655;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759199;2;2497950;0.655;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759199;3;1346198;0.644;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5753585;1;1046881;0.708;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761587;1;1850417;0.679;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763261;1;2173427;0.609;2;11;INCONCLUSIVO;2 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763103;1;347269;0.603;0;13;CONTRADITO;0 de 13 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762689;1;3546280;0.73;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762689;2;1610982;0.654;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823278,91825379,91825381,91825434,91825763,91827697,91829218,91830548;1;1747540;0.609;0;8;CONTRADITO;0 de 8 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762818;1;1573769;0.615;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762818;2;3523566;0.605;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762818;3;1752508;0.6;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762101;1;350852;0.741;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762101;2;3061300;0.691;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762759;1;1082743;0.727;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762759;2;1114871;0.667;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762759;3;2356376;0.625;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823989,91825431,91826233,91826688,91826796,91827090;1;1976579;0.696;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823989,91825431,91826233,91826688,91826796,91827090;2;1031057;0.681;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823989,91825431,91826233,91826688,91826796,91827090;3;1752417;0.679;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758782;1;345832;0.679;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758782;2;347564;0.636;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824258,91824876,91825061,91826093,91826551,91827725;1;1759924;0.655;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824258,91824876,91825061,91826093,91826551,91827725;2;2497950;0.655;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824258,91824876,91825061,91826093,91826551,91827725;3;1346198;0.644;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763604;1;1692497;0.615;0;12;CONTRADITO;0 de 12 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762857;1;3243110;0.61;0;11;INCONCLUSIVO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762857;2;1354851;0.607;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763499;1;4966048;0.754;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763499;2;2566009;0.632;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763434;1;1804066;0.727;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763434;2;3410483;0.69;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763434;3;5172295;0.681;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763239;1;1112649;0.704;0;14;CONTRADITO;0 de 14 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763239;2;1016523;0.633;12;14;INCONCLUSIVO;12 de 14 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763239;3;3242299;0.618;0;14;CONTRADITO;0 de 14 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824246,91825124,91827340,91828355,91829322;1;1208994;0.704;0;5;CONTRADITO;0 de 5 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824246,91825124,91827340,91828355,91829322;2;2172036;0.692;0;5;CONTRADITO;0 de 5 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824246,91825124,91827340,91828355,91829322;3;1372521;0.644;0;5;CONTRADITO;0 de 5 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764118;1;2121895;0.667;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764118;2;1714440;0.643;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764118;3;3321606;0.6;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91826734,91828638,91828739,91830731,91832168,91833775;1;1714329;0.609;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91826734,91828638,91828739,91830731,91832168,91833775;2;2331966;0.604;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91826734,91828638,91828739,91830731,91832168,91833775;3;1320409;0.6;0;6;CONTRADITO;0 de 6 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763976;1;2220691;0.698;9;10;INCONCLUSIVO;9 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763976;2;1774271;0.655;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763976;3;1678126;0.632;3;10;INCONCLUSIVO;3 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763107;1;1149620;0.776;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763107;2;1199268;0.667;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763107;3;1126086;0.667;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763089;1;3490575;0.772;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763089;2;1149536;0.64;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763089;3;1026619;0.632;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823601,91823662,91826541,91827850;1;1061316;0.727;0;4;CONTRADITO;0 de 4 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823601,91823662,91826541,91827850;2;1149638;0.618;0;4;CONTRADITO;0 de 4 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824967,91824968,91825706;1;2149456;0.714;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824967,91824968,91825706;2;2213126;0.702;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824967,91824968,91825706;3;1034835;0.679;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761574;1;2265109;0.708;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761574;2;1217847;0.644;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761574;3;1961108;0.623;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763988;1;1356585;0.692;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763988;2;3121769;0.632;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763988;3;1891868;0.623;0;11;CONTRADITO;0 de 11 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824711,91828716,91828861,91828929;1;1285507;0.653;0;4;CONTRADITO;0 de 4 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824711,91828716,91828861,91828929;2;2455550;0.638;0;4;CONTRADITO;0 de 4 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824711,91828716,91828861,91828929;3;2124934;0.627;0;4;CONTRADITO;0 de 4 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5752698;1;2319234;0.612;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764516;1;1099554;0.6;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763340;1;1149550;0.792;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763340;2;1061484;0.791;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763340;3;3653497;0.708;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764582;1;3549781;0.644;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762804;1;1714290;0.625;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764010;1;1288120;0.667;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764010;2;1061484;0.667;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764010;3;3335298;0.64;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763600;1;2569445;0.652;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762292;1;2316116;0.612;0;10;CONTRADITO;0 de 10 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762801;1;1640129;0.769;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762760;1;2321190;0.718;0;3;INCONCLUSIVO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762760;2;1157372;0.703;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762760;3;4198831;0.684;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763272;1;1979301;0.682;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763272;2;3218015;0.667;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763272;3;1260170;0.633;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760951;1;1285507;0.653;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760951;2;2455550;0.638;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760951;3;2124934;0.627;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764674;1;3454276;0.622;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764674;2;2615432;0.604;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764674;3;1149417;0.604;0;9;CONTRADITO;0 de 9 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764103;1;2227229;0.815;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764103;2;2344502;0.735;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764103;3;3527737;0.704;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764468;1;1513790;0.778;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764468;2;1291982;0.727;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764468;3;1205730;0.725;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763368;1;1451196;0.72;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763368;2;2579664;0.694;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823816,91828397,91829347;1;1204342;0.708;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823816,91828397,91829347;2;1961635;0.649;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752240;1;2149341;0.704;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752240;2;1497808;0.679;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752240;3;3459117;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763554;1;1061484;0.704;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763554;2;2306672;0.698;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763554;3;1288120;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827722,91828574,91829057;1;1694568;0.698;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827722,91828574,91829057;2;3331328;0.698;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827722,91828574,91829057;3;3217454;0.652;2;3;INCONCLUSIVO;2 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762290;1;1731282;0.698;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762290;2;2411793;0.652;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762290;3;3036463;0.603;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823969,91827283;1;1210107;0.667;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823969,91827283;2;1149555;0.636;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823969,91827283;3;277398;0.615;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762089;1;1676273;0.667;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762089;2;2042234;0.6;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762558;1;1989838;0.667;0;8;CONTRADITO;0 de 8 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763332;1;1311004;0.646;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763332;2;2350596;0.606;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763332;3;2009206;0.6;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825974,91827620,91832386;1;2492886;0.621;0;3;CONTRADITO;0 de 3 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824340,91831682;1;1415657;0.619;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824340,91831682;2;1066308;0.605;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763661;1;6347994;0.604;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762095;1;2488270;0.75;0;2;INCONCLUSIVO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762095;2;2646069;0.643;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762095;3;1038066;0.632;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762298;1;3549781;0.7;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762298;2;1176001;0.677;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762298;3;2374605;0.667;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764528;1;1976579;0.691;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764528;2;3318536;0.656;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764528;3;1143827;0.655;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5759398;1;1053099;0.667;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5759398;2;1690694;0.639;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5759398;3;2275890;0.621;0;7;CONTRADITO;0 de 7 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762576;1;3298907;0.632;1;6;INCONCLUSIVO;1 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762576;2;1543979;0.632;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762576;3;2626634;0.618;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763627;1;1345703;0.615;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763488;1;347427;0.609;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762811;1;4100782;0.609;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762852;1;9350627;0.792;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762852;2;1524603;0.776;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762852;3;1850417;0.735;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762178;1;2645969;0.78;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762178;2;3148767;0.645;1;4;INCONCLUSIVO;1 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762178;3;1545410;0.615;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830597,91833086;1;350639;0.78;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830597,91833086;2;4857233;0.762;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830597,91833086;3;1040569;0.702;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763514;1;1976579;0.762;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763514;2;1217847;0.694;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763514;3;1497808;0.681;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ACAO_EXTENSAO;91823410,91825247;1;3221619;0.75;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823410,91825247;2;347635;0.633;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823410,91825247;3;1674112;0.615;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762846;1;2094232;0.732;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762846;2;1659071;0.721;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762846;3;2968797;0.714;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763546;1;1458261;0.716;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763546;2;3216945;0.677;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763546;3;1976579;0.627;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762581;1;337223;0.706;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762581;2;3921178;0.69;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762581;3;2566009;0.679;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91822793,91823922;1;1149453;0.692;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91822793,91823922;2;1255946;0.667;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91822793,91823922;3;2363499;0.654;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764550;1;1228739;0.679;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762063;1;1211424;0.656;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762063;2;1280761;0.638;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762063;3;1802186;0.625;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5755546;1;1422960;0.64;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5755546;2;3524042;0.618;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5755546;3;1837366;0.609;0;6;CONTRADITO;0 de 6 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762278;1;1753033;0.638;0;5;CONTRADITO;0 de 5 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91829339,91830234;1;3238385;0.625;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91829339,91830234;2;3549899;0.625;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757536;1;3238385;0.625;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757536;2;3549899;0.625;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764015;1;2646318;0.619;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764015;2;1097569;0.609;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762244;1;2179045;0.6;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752277;1;1530760;0.791;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752277;2;1149384;0.694;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752277;3;1244198;0.691;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764572;1;347540;0.688;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764572;2;1271737;0.6;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762022;1;1690694;0.677;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762022;2;3783433;0.667;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762022;3;1891306;0.632;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764109;1;1221550;0.667;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764109;2;6350736;0.634;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764109;3;4665456;0.619;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763646;1;1149555;0.654;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5761984;1;2177253;0.627;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761984;2;1605626;0.618;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761984;3;1221519;0.603;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763948;1;2881512;0.612;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763948;2;2551234;0.604;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762002;1;2387280;0.607;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763632;1;1989838;0.604;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762813;1;2329932;0.6;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763340;1;1149550;0.792;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763340;2;1061484;0.791;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763340;3;3653497;0.708;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827634;1;1639912;0.76;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827634;2;1943220;0.698;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827634;3;3492344;0.689;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830164;1;1801855;0.746;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830164;2;1837238;0.679;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91830164;3;3070119;0.654;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825063;1;1801855;0.746;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825063;2;1837238;0.679;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825063;3;3070119;0.654;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764047;1;1850417;0.744;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764047;2;1143827;0.732;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764047;3;2411669;0.732;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762092;1;1777131;0.731;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762092;2;1549043;0.706;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762092;3;1149549;0.652;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762722;1;6346140;0.731;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762722;2;1031057;0.694;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762722;3;3321606;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827349;1;1804208;0.724;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827349;2;3061368;0.642;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827349;3;2212127;0.632;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824447;1;421717;0.721;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824447;2;2784359;0.655;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824447;3;1639565;0.647;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824329;1;6346140;0.72;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824329;2;3766151;0.711;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824329;3;9350627;0.681;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764672;1;1960421;0.719;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764672;2;2220685;0.714;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764672;3;348467;0.708;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763599;1;1031057;0.711;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763599;2;5372961;0.683;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763599;3;1811609;0.667;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5764780;1;4371320;0.704;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764780;2;1328152;0.704;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764780;3;41838;0.679;0;4;CONTRADITO;0 de 4 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763543;1;2578698;0.704;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763543;2;2374605;0.691;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763543;3;1372521;0.633;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91827962;1;1347719;0.703;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763834;1;1214075;0.816;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763834;2;3351562;0.75;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763834;3;1450075;0.706;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;59150;1;1803529;0.791;0;17;CONTRADITO;0 de 17 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;59150;2;1038066;0.739;0;17;CONTRADITO;0 de 17 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;59150;3;1714329;0.714;0;17;CONTRADITO;0 de 17 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764816;1;6350812;0.764;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762816;1;2313421;0.755;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762816;2;1802050;0.615;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762816;3;2141197;0.61;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;64472;1;1149549;0.727;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;64472;2;349026;0.711;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;64472;3;3214164;0.694;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764617;1;1338943;0.727;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764617;2;2413052;0.63;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764617;3;1323825;0.618;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752953;1;1734630;0.714;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752953;2;1837921;0.667;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752953;3;3087032;0.667;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763456;1;3420584;0.704;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763456;2;1303697;0.642;0;3;INCONCLUSIVO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763456;3;2213854;0.632;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760779;1;1281061;0.816;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760779;2;9350627;0.809;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760779;3;1137010;0.792;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824392;1;1251018;0.808;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824392;2;1920333;0.73;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824392;3;1291982;0.702;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763483;1;1345114;0.786;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763483;2;2496004;0.733;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763483;3;2941160;0.687;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763117;1;3550015;0.76;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763117;2;4973084;0.76;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763117;3;1850417;0.72;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763230;1;1047700;0.75;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763230;2;2306672;0.645;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763230;3;2275848;0.632;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761985;1;1792669;0.741;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761985;2;1949528;0.731;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761985;3;1153006;0.704;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91828979;1;6346140;0.731;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91828979;2;1031057;0.694;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91828979;3;3321606;0.667;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760431;1;1307508;0.731;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760431;2;2583622;0.638;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753061;1;4149590;0.73;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763368;1;1451196;0.72;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763368;2;2579664;0.694;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763850;1;2220691;0.719;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763850;2;1168647;0.679;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763850;3;1714418;0.667;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5762770;1;1328152;0.7;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762770;2;2199774;0.656;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762770;3;1081965;0.656;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5753559;1;1794601;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762725;1;2375615;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762725;2;2239419;0.625;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762725;3;1260170;0.609;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5755329;1;4344514;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5758520;1;2917953;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5761534;1;1292328;1.0;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763989;1;1509949;0.787;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763989;2;2277375;0.737;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763989;3;1802186;0.724;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764569;1;1849595;0.731;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764569;2;6349507;0.681;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764569;3;5998072;0.667;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763093;1;2971602;0.73;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763093;2;349684;0.7;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763093;3;2575537;0.696;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763660;1;2239386;0.723;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763660;2;346785;0.708;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763660;3;1149424;0.7;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763836;1;2718169;0.723;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763836;2;350509;0.696;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763836;3;2432953;0.682;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762579;1;1569480;0.721;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762579;2;1675246;0.645;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762579;3;2276354;0.643;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761551;1;1753398;0.7;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761551;2;1509949;0.656;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761551;3;1837359;0.656;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762770;1;1328152;0.7;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762770;2;2199774;0.656;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762770;3;1081965;0.656;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763412;1;1099554;0.7;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764730;1;2865332;0.7;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764730;2;2374605;0.667;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764730;3;1015189;0.615;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17266;1;6346130;1.0;25;25;CONFIRMADO;25 de 25 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17562;1;5372961;1.0;0;15;CONTRADITO;0 de 15 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;26285;1;3149599;1.0;1;1;CONFIRMADO;1 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22758;1;3371308;0.893;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22758;2;2720553;0.712;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22758;3;1352037;0.694;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;19584;1;1320409;0.851;0;20;CONTRADITO;0 de 20 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;19584;2;3783433;0.756;0;20;CONTRADITO;0 de 20 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;19584;3;1850417;0.723;0;20;CONTRADITO;0 de 20 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753538;1;3374650;0.828;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753538;2;2343264;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753538;3;1378789;0.645;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3588459;1;2257836;0.818;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3588459;2;2571630;0.636;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3588459;3;347052;0.622;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;15561;1;1417822;0.816;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;15561;2;9350627;0.809;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;15561;3;1320409;0.792;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757507;1;2316237;0.816;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757507;2;1555898;0.72;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757507;3;2432718;0.7;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754923;1;3081596;0.815;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754923;2;1217847;0.717;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754923;3;1038066;0.708;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759304;1;1451214;0.815;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759304;2;1350249;0.714;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759304;3;3280784;0.702;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757433;1;3075402;0.81;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757433;2;1543979;0.653;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757433;3;1290074;0.652;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760487;1;1251018;0.808;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760487;2;1920333;0.73;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760487;3;1291982;0.702;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22978;1;1674328;0.8;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22978;2;2002253;0.698;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22978;3;2674643;0.619;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753350;1;2124934;0.8;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753350;2;1345114;0.755;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753350;3;1451214;0.727;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758388;1;2578698;0.8;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758388;2;1372521;0.75;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758388;3;3337124;0.706;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17592;1;2346233;0.793;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17592;2;349764;0.69;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17592;3;2003812;0.654;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25461;1;349801;0.792;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25461;2;3297515;0.714;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25461;3;3061368;0.711;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752679;1;1976579;0.792;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752679;2;2885532;0.656;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752679;3;2177362;0.667;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22143;1;1091789;0.784;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22143;2;1503011;0.745;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22143;3;338397;0.735;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24222;1;5172295;0.78;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24222;2;1422265;0.773;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24222;3;1515200;0.711;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752175;1;1415657;0.78;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752175;2;1319218;0.68;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752175;3;1287263;0.64;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23735;1;1475328;0.769;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23735;2;1451614;0.718;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23735;3;2548653;0.684;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760339;1;1100806;0.762;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760339;2;1747540;0.604;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760339;3;1648735;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24351;1;1949528;0.76;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24351;2;1792669;0.731;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24351;3;103142;0.691;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761991;1;1053099;0.76;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761991;2;1752417;0.69;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761991;3;5372961;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753668;1;1150023;0.757;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753668;2;4098162;0.737;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753668;3;1414328;0.682;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22830;1;1332434;0.756;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22830;2;1149453;0.744;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22830;3;3766151;0.732;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755394;1;1299003;0.756;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755394;2;1759924;0.745;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755394;3;1734630;0.711;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22732;1;1988053;0.75;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22732;2;2379141;0.73;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22732;3;2220417;0.667;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752236;1;1698154;0.75;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752236;2;1323825;0.706;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752236;3;6349819;0.68;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758670;1;4857233;0.75;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758670;2;1040569;0.724;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758670;3;1920333;0.687;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24405;1;3316092;0.743;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24405;2;1160736;0.651;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24405;3;1731282;0.629;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17960;1;1475328;0.739;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17960;2;1451614;0.652;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17960;3;3432360;0.627;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17864;1;2213126;0.733;0;11;CONTRADITO;0 de 11 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17864;2;346879;0.714;0;11;CONTRADITO;0 de 11 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17864;3;2049947;0.655;0;11;CONTRADITO;0 de 11 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759604;1;1221519;0.731;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752595;1;2211149;0.73;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752595;2;3189656;0.678;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752595;3;1169246;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752808;1;7349918;0.727;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752808;2;3766151;0.698;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752808;3;1060742;0.696;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757109;1;277353;0.724;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757109;2;1149521;0.721;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757109;3;1811609;0.714;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25447;1;1497808;0.723;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25447;2;7349918;0.667;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25447;3;3548652;0.667;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756463;1;1554468;0.723;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756463;2;2374605;0.72;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756463;3;396683;0.696;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758225;1;1554468;0.723;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758225;2;2374605;0.72;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758225;3;396683;0.696;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;64477;1;350247;0.723;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;64477;2;346160;0.696;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;64477;3;1630654;0.682;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20789;1;1513376;0.721;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20789;2;2373588;0.63;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20789;3;1054749;0.613;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20874;1;1149639;0.719;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20874;2;1174356;0.667;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20874;3;1518086;0.635;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752497;1;7336527;0.717;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752497;2;1272710;0.704;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752497;3;1299003;0.681;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;18676;1;1149575;0.711;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;18676;2;1753896;0.692;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;18676;3;3186751;0.68;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761574;1;2265109;0.708;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761574;2;1217847;0.644;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761574;3;1961108;0.623;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753034;1;926826;0.706;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753034;2;1675070;0.706;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753034;3;12746;0.684;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761547;1;4149590;0.706;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761547;2;1678080;0.706;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761547;3;2275890;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752243;1;1675234;0.704;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752243;2;2453213;0.702;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752243;3;1372521;0.667;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753079;1;3142757;0.703;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753079;2;2688224;0.615;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753079;3;1700539;0.609;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825171,91826974;1;3533060;0.69;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825171,91826974;2;2140727;0.678;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825171,91826974;3;1320409;0.642;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91826601,91826732;1;1053099;0.667;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91826601,91826732;2;1690694;0.639;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91826601,91826732;3;2275890;0.621;0;2;CONTRADITO;0 de 2 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823344;1;3216945;0.667;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823344;2;3290329;0.632;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91823344;3;3318536;0.623;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762703;1;2411277;0.667;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760185;1;3482970;0.652;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760185;2;277370;0.64;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5760185;3;1714923;0.632;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763332;1;1311004;0.646;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763332;2;2350596;0.606;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763332;3;2009206;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761987;1;1280761;0.643;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762677;1;1721835;0.64;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762677;2;5372961;0.638;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762677;3;1313157;0.623;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91833659;1;1513790;0.633;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91833659;2;2614463;0.623;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91833659;3;2241320;0.623;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764200;1;1513790;0.633;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764200;2;2614463;0.623;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764200;3;2241320;0.623;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91824239;1;3499854;0.632;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763597;1;1165367;0.63;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763597;2;1288576;0.627;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763597;3;347427;0.618;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763607;1;2015161;0.61;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762813;1;2329932;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764734;1;2348083;0.697;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764734;2;1513243;0.657;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764734;3;1048587;0.639;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763671;1;1422265;0.691;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763671;2;2177362;0.678;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763671;3;1053099;0.615;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5762158;1;3499854;0.686;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762158;2;350486;0.679;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763837;1;1961061;0.667;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763837;2;3113436;0.606;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752447;1;3524904;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752447;2;4523538;0.625;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752447;3;2277465;0.609;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;16260;1;3158546;0.656;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762198;1;3549678;0.652;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762641;1;350633;0.627;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762641;2;1331352;0.627;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762641;3;1850417;0.627;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762077;1;2621720;0.623;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762308;1;1422519;0.622;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762308;2;1215166;0.621;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762308;3;1149565;0.615;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754053;1;2316116;0.619;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763487;1;1222065;0.61;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761995;1;1755267;0.602;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764788;1;3214434;0.6;0;3;CONTRADITO;0 de 3 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764790;1;1801769;0.696;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764790;2;4291994;0.638;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764790;3;2245086;0.615;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762779;1;5372961;0.681;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762779;2;3444158;0.655;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762779;3;1850417;0.654;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825245;1;1850417;0.679;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91834080;1;1150483;0.667;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91834080;2;2042234;0.667;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91834080;3;1168190;0.651;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764114;1;1840342;0.667;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764114;2;2859570;0.64;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764114;3;2276343;0.636;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5761527;1;2200719;0.659;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764115;1;1805278;0.655;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764115;2;1932012;0.612;0;2;INCONCLUSIVO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764115;3;2374822;0.61;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764737;1;1149536;0.654;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764737;2;4149590;0.623;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764737;3;1417822;0.618;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762696;1;2613423;0.651;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762696;2;1998972;0.647;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762696;3;4491742;0.604;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763098;1;1735107;0.644;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91831646;1;1379211;0.643;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763629;1;1260170;0.641;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825112;1;1422960;0.64;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825112;2;3524042;0.618;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825112;3;1837366;0.609;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762291;1;3221619;0.64;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762810;1;1476049;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762810;2;3492344;0.615;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762810;3;3273049;0.615;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762807;1;1549337;0.632;0;2;CONTRADITO;0 de 2 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825030;1;3238385;0.625;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ACAO_EXTENSAO;91825030;2;3549899;0.625;0;1;CONTRADITO;0 de 1 ações de extensão na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761063;1;2942606;0.625;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761063;2;2571630;0.621;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761063;3;1397100;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764579;1;3151644;0.692;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764579;2;2585217;0.651;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764579;3;1574643;0.636;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764747;1;1998972;0.688;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764747;2;2276334;0.65;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764747;3;2328351;0.634;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763388;1;1545315;0.686;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762769;1;1891306;0.678;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762769;2;6350757;0.643;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762769;3;2371158;0.621;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763372;1;3157135;0.667;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763372;2;1040569;0.63;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763372;3;2290876;0.612;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763968;1;1305184;0.667;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763968;2;1337862;0.603;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5763968;3;1674041;0.603;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5752089;1;1149506;0.667;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5752089;2;2177970;0.618;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_SERVIDOR;5752089;3;1882699;0.612;0;0;INCONCLUSIVO;sem registros para conferir;2026-12-01
+ID_DOCENTE_SIGAA;5759199;1;1759924;0.655;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5759199;2;2497950;0.655;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5759199;3;1346198;0.644;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764539;1;1149515;0.643;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5764539;2;2492713;0.6;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762810;1;1476049;0.638;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762810;2;3492344;0.615;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762810;3;3273049;0.615;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5756425;1;2140673;0.638;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5756425;2;1291544;0.635;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5756425;3;1086214;0.625;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762814;1;1523907;0.636;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762814;2;1549838;0.6;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5763960;1;2411277;0.612;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762811;1;4100782;0.609;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_DOCENTE_SIGAA;5762123;1;3012291;0.603;0;1;CONTRADITO;0 de 1 turmas avaliadas na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752020;1;2099065;0.698;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752020;2;1807863;0.634;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752020;3;2087827;0.619;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756321;1;9350627;0.698;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756321;2;1850417;0.682;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756321;3;1524603;0.682;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22633;1;2314118;0.696;0;16;CONTRADITO;0 de 16 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22194;1;1356585;0.694;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22194;2;396864;0.621;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22194;3;347496;0.612;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23846;1;1714440;0.694;0;14;CONTRADITO;0 de 14 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23846;2;1883170;0.607;0;14;CONTRADITO;0 de 14 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753069;1;2086472;0.694;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753069;2;1345675;0.642;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753069;3;2704485;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24794;1;3499854;0.692;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24893;1;1138433;0.692;0;19;CONTRADITO;0 de 19 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24893;2;2613423;0.652;0;19;CONTRADITO;0 de 19 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24893;3;349104;0.604;0;19;CONTRADITO;0 de 19 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5751852;1;1757294;0.692;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5751852;2;1714865;0.682;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5751852;3;3371308;0.68;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752168;1;2412258;0.692;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22205;1;4149590;0.691;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22205;2;1714329;0.682;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22205;3;9350627;0.681;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755491;1;1225081;0.691;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755491;2;2583622;0.652;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755491;3;1695600;0.645;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752965;1;1961635;0.688;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752965;2;1323598;0.667;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756826;1;926826;0.688;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756826;2;1552847;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756826;3;2913810;0.649;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23922;1;1863377;0.684;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23922;2;2548653;0.632;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23922;3;1149385;0.619;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752163;1;1057540;0.684;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752163;2;1415086;0.651;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752163;3;4886092;0.651;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25979;1;2363499;0.683;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25979;2;1217847;0.638;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25979;3;1281061;0.651;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;16607;1;1172876;0.682;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;16607;2;1694568;0.652;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;16607;3;3331328;0.652;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23199;1;2613606;0.681;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23199;2;2121234;0.65;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752178;1;2330102;0.681;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752178;2;1012850;0.642;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752178;3;2520918;0.644;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756334;1;2374605;0.681;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756334;2;2358823;0.65;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756334;3;1569526;0.605;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23063;1;2173436;0.679;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23063;2;1849595;0.678;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23063;3;1258707;0.644;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752942;1;2306672;0.679;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756929;1;4149590;0.678;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756929;2;1872928;0.655;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756929;3;3783433;0.64;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;2293833;1;3465111;0.677;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;2293833;2;2329140;0.618;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22696;1;1372521;0.676;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22696;2;3186751;0.635;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22696;3;1753896;0.646;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24071;1;3152261;0.667;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24071;2;2085604;0.63;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24071;3;4213130;0.604;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24342;1;2276334;0.667;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3588464;1;2090142;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3588464;2;1673465;0.655;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3588464;3;1503769;0.63;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752223;1;347428;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752223;2;1777131;0.654;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752223;3;1149549;0.652;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752684;1;1046881;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752964;1;1495851;0.667;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754619;1;3057767;0.667;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754619;2;1714044;0.636;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5754619;3;1211517;0.63;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755545;1;1841981;0.667;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755545;2;1014202;0.622;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760247;1;3112644;0.656;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760247;2;3149773;0.644;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760247;3;4304889;0.632;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753028;1;2275848;0.655;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753028;2;2359617;0.6;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;26025;1;349089;0.655;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752258;1;1289535;0.654;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752258;2;1217847;0.621;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758385;1;1303697;0.654;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758385;2;3469696;0.63;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5758385;3;1934762;0.612;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752387;1;2364334;0.653;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752387;2;3566112;0.638;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752387;3;1801855;0.623;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753989;1;2451906;0.653;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753989;2;1025963;0.621;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760951;1;1285507;0.653;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760951;2;2455550;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5760951;3;2124934;0.627;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763395;1;1645961;0.653;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763395;2;3359142;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5763395;3;3026118;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24417;1;1013173;0.652;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753643;1;1679481;0.652;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753643;2;2673727;0.652;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753643;3;1674041;0.632;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759148;1;2506087;0.652;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759148;2;2553991;0.615;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759148;3;1714249;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752701;1;1837238;0.651;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752701;2;1688259;0.622;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752701;3;2218942;0.6;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753571;1;2319151;0.65;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;21973;1;3859784;0.649;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;21973;2;1088824;0.6;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22014;1;2279106;0.649;0;49;CONTRADITO;0 de 49 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756408;1;1731226;0.647;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5756408;2;1714418;0.64;0;7;INCONCLUSIVO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;21597;1;3524904;0.646;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752170;1;2276305;0.645;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23678;1;1291544;0.643;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23678;2;1086214;0.632;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23678;3;6350757;0.607;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;19183;1;2718169;0.642;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759387;1;2860177;0.638;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759387;2;1696755;0.632;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759387;3;2613423;0.619;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22703;1;1337383;0.636;0;6;CONTRADITO;0 de 6 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23683;1;3549899;0.636;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752276;1;1149575;0.636;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752276;2;1017535;0.604;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752276;3;4322109;0.6;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752998;1;1254860;0.636;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755378;1;2411793;0.636;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755378;2;1046881;0.636;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22189;1;2682821;0.634;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22189;2;1332606;0.609;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22189;3;2099065;0.605;0;10;CONTRADITO;0 de 10 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25432;1;346160;0.634;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25432;2;1630654;0.615;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25432;3;2510306;0.6;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25467;1;1547315;0.634;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17914;1;1453885;0.632;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17914;2;3390496;0.622;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17914;3;2496004;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;22001;1;1149351;0.632;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752250;1;5809362;0.632;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5752250;2;1756394;0.619;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;91807;1;2784359;0.632;0;8;CONTRADITO;0 de 8 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;37243;1;3087032;0.627;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;37243;2;1079298;0.609;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759926;1;1369808;0.627;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5759926;2;1134647;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753820;1;2083593;0.625;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24599;1;2313421;0.623;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24849;1;350509;0.622;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24849;2;2087244;0.605;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;15564;1;1675070;0.612;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;15564;2;1142787;0.621;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755608;1;1493578;0.621;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755392;1;3159602;0.619;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20237;1;1700539;0.618;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;20237;2;1213158;0.61;0;7;CONTRADITO;0 de 7 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23017;1;2012116;0.618;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;23017;2;3105236;0.609;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;25428;1;3804157;0.615;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755563;1;1630654;0.612;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5755563;2;3240279;0.607;0;5;CONTRADITO;0 de 5 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5762096;1;1352037;0.612;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;62247;1;2913810;0.612;0;4;CONTRADITO;0 de 4 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753687;1;1347719;0.611;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3031948;1;2351800;0.61;0;11;CONTRADITO;0 de 11 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;3031948;2;3214278;0.607;0;11;CONTRADITO;0 de 11 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24871;1;1714440;0.609;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;59055;1;1323825;0.609;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;59055;2;1415657;0.6;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5753635;1;1934762;0.607;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5757765;1;1694892;0.606;0;3;CONTRADITO;0 de 3 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;17982;1;1515200;0.6;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;21591;1;1283441;0.6;0;1;CONTRADITO;0 de 1 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;24889;1;1048587;0.6;0;9;CONTRADITO;0 de 9 projetos de IC na página pública do docente no SIGAA;2026-12-01
+ID_SERVIDOR;5761033;1;1422519;0.6;0;2;CONTRADITO;0 de 2 projetos de IC na página pública do docente no SIGAA;2026-12-01

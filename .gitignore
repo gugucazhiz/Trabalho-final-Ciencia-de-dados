@@ -1,8 +1,14 @@
-# Dados (brutos, curados e cache do SIGAA têm SIAPEs) — ficam fora do Git
-/data/
-/etl/curadoria/
+# Dados dos docentes são públicos (dados.ufrn.br e SIGAA) e ficam versionados:
+# data/curated, data/raw/simulado, etl/curadoria, caches do SIGAA e o manifesto.
+# Só os CSVs brutos do dados.ufrn.br ficam fora: ~800 MB, alguns acima do limite
+# de 100 MB do GitHub, e o pipeline baixa de novo (conferindo o sha256 do manifesto).
+/data/raw/real/*/
+!/data/raw/real/sigaa_perfis/
+!/data/raw/real/sigaa_paginas/
+
+# Cópias da planilha geradas quando a original está aberta
+revisao_pendencias_*.xlsx
 /entrega/*.zip
-*.xlsx
 
 # Python
 .venv/

@@ -1,0 +1,112 @@
+{
+  "universo": {
+    "docentes_cadastro": 66,
+    "docentes_quadro": 65,
+    "elegiveis": 64,
+    "com_nota": 64,
+    "flags": {
+      "flag_afastado_capacitacao": 1,
+      "flag_licenca_prolongada": 1,
+      "flag_cargo_gestao": 2,
+      "flag_cedido": 1,
+      "flag_ingresso_recente": 1
+    },
+    "grupos_normalizacao": {
+      "UNIDADE": 62,
+      "CENTRO": 3
+    }
+  },
+  "vinculo": {
+    "xref_por_metodo": [
+      {
+        "tipo_identificador": "ID_DOCENTE_SIGAA",
+        "metodo_vinculo": "PONTE_TURMA",
+        "n": 63
+      },
+      {
+        "tipo_identificador": "ID_SERVIDOR",
+        "metodo_vinculo": "NOME_UNIDADE",
+        "n": 29
+      },
+      {
+        "tipo_identificador": "ID_SERVIDOR",
+        "metodo_vinculo": "PONTE_PROJ_ENSINO",
+        "n": 27
+      },
+      {
+        "tipo_identificador": "SIAPE",
+        "metodo_vinculo": "DIRETO",
+        "n": 66
+      }
+    ],
+    "pendencias_por_motivo": [
+      {
+        "dataset_origem": "atividades-de-extensao",
+        "motivo": "FUZZY_BAIXA_CONFIANCA",
+        "n": 1
+      },
+      {
+        "dataset_origem": "atividades-de-extensao",
+        "motivo": "HOMONIMO",
+        "n": 2
+      },
+      {
+        "dataset_origem": "atividades-de-extensao",
+        "motivo": "SEM_CANDIDATO",
+        "n": 1
+      },
+      {
+        "dataset_origem": "avaliacoes-de-docencia",
+        "motivo": "FORA_DO_UNIVERSO",
+        "n": 1
+      }
+    ]
+  },
+  "ensino": {
+    "avaliacoes_na_janela": 685,
+    "avaliacoes_vinculadas_a_siape": 683,
+    "taxa_vinculo_avaliacoes": 0.9971,
+    "turmas_avaliadas_do_universo": 672,
+    "turmas_com_matriculados": 672
+  },
+  "pesquisa": {
+    "pesquisadores_vinculados": 56,
+    "pesquisadores_total": 56,
+    "orientacoes_ic_na_janela": 76,
+    "orientacoes_ic_vinculadas": 76,
+    "taxa_vinculo_ic": 1.0
+  },
+  "extensao": {
+    "acoes_validas_na_janela": 115,
+    "acoes_vinculadas_a_docente_do_universo": 110,
+    "taxa_vinculo_extensao": 0.9565,
+    "coordenadores_distintos_nao_docentes": 1,
+    "metodos_vinculo_extensao": {
+      "NOME_UNIDADE": 110
+    }
+  },
+  "digital": {
+    "perfis_digitais_coletados": 64
+  },
+  "distribuicao": {
+    "estrelas": {
+      "1": 10,
+      "2": 34,
+      "3": 17,
+      "4": 3
+    },
+    "score_quartis": {
+      "0.0": 8.96,
+      "0.25": 35.14,
+      "0.5": 44.08,
+      "0.75": 54.39,
+      "1.0": 81.42
+    },
+    "dimensoes_media": {
+      "ENSINO": 52.48,
+      "PESQUISA": 37.4,
+      "EXTENSAO": 47.48,
+      "DIGITAL": 37.66
+    }
+  }
+}

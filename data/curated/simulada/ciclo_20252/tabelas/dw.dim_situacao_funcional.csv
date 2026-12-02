@@ -1,0 +1,33 @@
+sk_situacao,flag_afastado_capacitacao,flag_licenca_prolongada,flag_cargo_gestao,flag_cedido,flag_ingresso_recente,flag_elegivel_ranking,descricao
+1,False,False,False,False,False,True,regular
+2,True,False,False,False,False,True,afastado p/ capacitação
+3,False,True,False,False,False,True,licença prolongada
+4,True,True,False,False,False,True,"afastado p/ capacitação, licença prolongada"
+5,False,False,True,False,False,True,direção/chefia
+6,True,False,True,False,False,True,"afastado p/ capacitação, direção/chefia"
+7,False,True,True,False,False,True,"licença prolongada, direção/chefia"
+8,True,True,True,False,False,True,"afastado p/ capacitação, licença prolongada, direção/chefia"
+9,False,False,False,True,False,False,cedido (inelegível)
+10,True,False,False,True,False,False,"afastado p/ capacitação, cedido (inelegível)"
+11,False,True,False,True,False,False,"licença prolongada, cedido (inelegível)"
+12,True,True,False,True,False,False,"afastado p/ capacitação, licença prolongada, cedido (inelegível)"
+13,False,False,True,True,False,False,"direção/chefia, cedido (inelegível)"
+14,True,False,True,True,False,False,"afastado p/ capacitação, direção/chefia, cedido (inelegível)"
+15,False,True,True,True,False,False,"licença prolongada, direção/chefia, cedido (inelegível)"
+16,True,True,True,True,False,False,"afastado p/ capacitação, licença prolongada, direção/chefia, cedido (inelegível)"
+17,False,False,False,False,True,True,ingresso recente
+18,True,False,False,False,True,True,"afastado p/ capacitação, ingresso recente"
+19,False,True,False,False,True,True,"licença prolongada, ingresso recente"
+20,True,True,False,False,True,True,"afastado p/ capacitação, licença prolongada, ingresso recente"
+21,False,False,True,False,True,True,"direção/chefia, ingresso recente"
+22,True,False,True,False,True,True,"afastado p/ capacitação, direção/chefia, ingresso recente"
+23,False,True,True,False,True,True,"licença prolongada, direção/chefia, ingresso recente"
+24,True,True,True,False,True,True,"afastado p/ capacitação, licença prolongada, direção/chefia, ingresso recente"
+25,False,False,False,True,True,False,"cedido (inelegível), ingresso recente"
+26,True,False,False,True,True,False,"afastado p/ capacitação, cedido (inelegível), ingresso recente"
+27,False,True,False,True,True,False,"licença prolongada, cedido (inelegível), ingresso recente"
+28,True,True,False,True,True,False,"afastado p/ capacitação, licença prolongada, cedido (inelegível), ingresso recente"
+29,False,False,True,True,True,False,"direção/chefia, cedido (inelegível), ingresso recente"
+30,True,False,True,True,True,False,"afastado p/ capacitação, direção/chefia, cedido (inelegível), ingresso recente"
+31,False,True,True,True,True,False,"licença prolongada, direção/chefia, cedido (inelegível), ingresso recente"
+32,True,True,True,True,True,False,"afastado p/ capacitação, licença prolongada, direção/chefia, cedido (inelegível), ingresso recente"

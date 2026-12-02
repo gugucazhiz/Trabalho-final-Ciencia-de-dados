@@ -1,8 +1,8 @@
 # Ranking dos Docentes da UFRN — projeto
 
-Material de uso interno do grupo. O código não contém dados pessoais, mas os arquivos em
-`etl/curadoria/` e `data/raw/real/sigaa_perfis/` têm SIAPEs e informações de perfis públicos.
-Não repasse para fora do grupo.
+Repositório: `github.com/gugucazhiz/Trabalho-final-Ciencia-de-dados`. Os dados dos docentes usados aqui
+(SIAPE, nome, lotação, perfis do SIGAA) são públicos e de livre acesso, e ficam versionados junto com o código:
+base curada (`data/curated/`), curadoria (`etl/curadoria/`) e caches do SIGAA (`data/raw/real/sigaa_*`).
 
 | Pasta | O que é |
 |---|---|
@@ -17,7 +17,7 @@ Não repasse para fora do grupo.
 
 ## Do zero ao site rodando
 
-Requisitos: Python 3.11+ e Node.js 20+.
+Requisitos: Python 3.11+ e Node.js 24+ (`web/.nvmrc`).
 
 ```bash
 # 1. ETL: baixa ~800 MB do dados.ufrn.br na primeira vez (cache em data/raw/real)
@@ -38,11 +38,12 @@ Sem internet, `python -m ranking_etl.pipeline --fonte simulada` roda tudo com da
 
 ```bash
 python api/sincronizar_dados.py        # copia o ranking do ciclo mais recente para api/dados/
-git add api/dados && git commit -m "dados: ciclo <AAAAP>" && git push
+git add data etl/curadoria api/dados && git commit -m "dados: ciclo <AAAAP>" && git push
 ```
 
-O Render publica a API e o site de novo a partir desse arquivo. A pasta `data/` e `etl/curadoria/`
-não vão para o Git (têm SIAPEs): a curadoria circula entre o grupo pelo zip do projeto.
+O Render publica a API e o site de novo. Só os CSVs brutos do dados.ufrn.br (`data/raw/real/<dataset>/`,
+~800 MB, alguns acima do limite de 100 MB do GitHub) ficam fora do Git: o pipeline baixa de novo e confere
+o sha256 de cada arquivo com `data/raw/real/manifesto.json`.
 
 ## Fluxo de curadoria
 
@@ -52,4 +53,4 @@ não vão para o Git (têm SIAPEs): a curadoria circula entre o grupo pelo zip d
 
 Detalhes em `etl/README.md`.
 
-Recomendação: em vez de trocar zips, coloquem este projeto num repositório Git privado. O `.gitignore` já exclui os dados brutos e as dependências.
+Decisões de curadoria (`etl/curadoria/*.csv`) e a planilha preenchida devem ir para o Git: é o histórico de quem decidiu o quê.

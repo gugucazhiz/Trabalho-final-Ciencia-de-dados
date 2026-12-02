@@ -1,0 +1,166 @@
+{
+  "universo": {
+    "docentes_cadastro": 2865,
+    "docentes_quadro": 2419,
+    "elegiveis": 2391,
+    "com_nota": 2391,
+    "flags": {
+      "flag_afastado_capacitacao": 387,
+      "flag_licenca_prolongada": 151,
+      "flag_cargo_gestao": 232,
+      "flag_cedido": 28,
+      "flag_ingresso_recente": 200
+    },
+    "grupos_normalizacao": {
+      "UNIDADE": 2354,
+      "INSTITUICAO": 46,
+      "CENTRO": 19
+    }
+  },
+  "vinculo": {
+    "xref_por_metodo": [
+      {
+        "tipo_identificador": "ID_DOCENTE_SIGAA",
+        "metodo_vinculo": "CONFIRMADO_SIGAA",
+        "n": 28
+      },
+      {
+        "tipo_identificador": "ID_DOCENTE_SIGAA",
+        "metodo_vinculo": "PONTE_TURMA",
+        "n": 2354
+      },
+      {
+        "tipo_identificador": "ID_SERVIDOR",
+        "metodo_vinculo": "CONFIRMADO_SIGAA",
+        "n": 2
+      },
+      {
+        "tipo_identificador": "ID_SERVIDOR",
+        "metodo_vinculo": "NOME_GLOBAL",
+        "n": 28
+      },
+      {
+        "tipo_identificador": "ID_SERVIDOR",
+        "metodo_vinculo": "NOME_UNIDADE",
+        "n": 1081
+      },
+      {
+        "tipo_identificador": "ID_SERVIDOR",
+        "metodo_vinculo": "PONTE_PROJ_ENSINO",
+        "n": 1162
+      },
+      {
+        "tipo_identificador": "SIAPE",
+        "metodo_vinculo": "DIRETO",
+        "n": 2865
+      }
+    ],
+    "pendencias_por_motivo": [
+      {
+        "dataset_origem": "atividades-de-extensao",
+        "motivo": "HOMONIMO",
+        "n": 2
+      },
+      {
+        "dataset_origem": "atividades-de-extensao",
+        "motivo": "SEM_CANDIDATO",
+        "n": 249
+      },
+      {
+        "dataset_origem": "avaliacoes-de-docencia",
+        "motivo": "FORA_DO_UNIVERSO",
+        "n": 666
+      },
+      {
+        "dataset_origem": "avaliacoes-de-docencia",
+        "motivo": "SEM_CANDIDATO",
+        "n": 220
+      },
+      {
+        "dataset_origem": "bolsistas-de-iniciacao-cientifica",
+        "motivo": "FORA_DO_UNIVERSO",
+        "n": 291
+      },
+      {
+        "dataset_origem": "bolsistas-de-iniciacao-cientifica",
+        "motivo": "HOMONIMO",
+        "n": 2
+      },
+      {
+        "dataset_origem": "bolsistas-de-iniciacao-cientifica",
+        "motivo": "SEM_CANDIDATO",
+        "n": 245
+      },
+      {
+        "dataset_origem": "grupos-de-pesquisa",
+        "motivo": "FORA_DO_UNIVERSO",
+        "n": 30
+      },
+      {
+        "dataset_origem": "grupos-de-pesquisa",
+        "motivo": "SEM_CANDIDATO",
+        "n": 18
+      },
+      {
+        "dataset_origem": "pesquisadores",
+        "motivo": "FORA_DO_UNIVERSO",
+        "n": 6
+      },
+      {
+        "dataset_origem": "pesquisadores",
+        "motivo": "HOMONIMO",
+        "n": 10
+      }
+    ]
+  },
+  "ensino": {
+    "avaliacoes_na_janela": 52821,
+    "avaliacoes_vinculadas_a_siape": 43115,
+    "taxa_vinculo_avaliacoes": 0.8162,
+    "turmas_avaliadas_do_universo": 41826,
+    "turmas_com_matriculados": 41810
+  },
+  "pesquisa": {
+    "pesquisadores_vinculados": 1716,
+    "pesquisadores_total": 1816,
+    "orientacoes_ic_na_janela": 8432,
+    "orientacoes_ic_vinculadas": 8069,
+    "taxa_vinculo_ic": 0.9569
+  },
+  "extensao": {
+    "acoes_validas_na_janela": 10481,
+    "acoes_vinculadas_a_docente_do_universo": 7264,
+    "taxa_vinculo_extensao": 0.6931,
+    "coordenadores_distintos_nao_docentes": 292,
+    "metodos_vinculo_extensao": {
+      "NOME_UNIDADE": 6878,
+      "NOME_GLOBAL": 366,
+      "CONFIRMADO_SIGAA": 20
+    }
+  },
+  "digital": {
+    "perfis_digitais_coletados": 2417
+  },
+  "distribuicao": {
+    "estrelas": {
+      "1": 554,
+      "2": 768,
+      "3": 743,
+      "4": 287,
+      "5": 39
+    },
+    "score_quartis": {
+      "0.0": 0.0,
+      "0.25": 31.64,
+      "0.5": 47.28,
+      "0.75": 61.72,
+      "1.0": 100.0
+    },
+    "dimensoes_media": {
+      "ENSINO": 56.01,
+      "PESQUISA": 38.2,
+      "EXTENSAO": 37.17,
+      "DIGITAL": 50.85
+    }
+  }
+}

@@ -1,0 +1,6 @@
+sk_fonte,codigo,metodo_coleta,observacao
+1,SIGAA,PAGINA_PUBLICA,Campos públicos do portal do docente.
+2,LATTES,PAGINA_PUBLICA,"Link e data de atualização, lidos da página pública do SIGAA."
+3,GITHUB,AUTODECLARADO,Link declarado pelo docente no SIGAA/Lattes.
+4,YOUTUBE,AUTODECLARADO,Link declarado pelo docente no SIGAA/Lattes.
+5,SITE,AUTODECLARADO,Página pessoal declarada no Lattes.

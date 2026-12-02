@@ -1,0 +1,11 @@
+sk_indicador,codigo,dimensao,nome,descricao,peso_na_dimensao,sk_metodologia,dataset_fonte,transformacao
+1,ENS_AVAL,ENSINO,Avaliação discente (amortecida),"Média de 'postura profissional' e 'atuação profissional' dadas pelos discentes, por turma, puxada para a média do departamento quanto menor a turma (o portal não publica quantos responderam). A autoavaliação do aluno não entra.",0.7,1,avaliacoes-de-docencia + matriculas-componentes,LINEAR
+2,ENS_CARGA,ENSINO,Carga horária didática,Carga horária dedicada a turmas por semestre em que o docente esteve disponível (semestres de afastamento/licença não entram na divisão). Não se aplica a docentes em direção ou chefia.,0.3,1,turmas,LINEAR
+3,PESQ_PROJETOS,PESQUISA,Projetos de pesquisa,"Projetos de pesquisa em que atua (internos + externos), com a coordenação contando em dobro.",0.45,1,pesquisadores,LOG1P
+4,PESQ_IC,PESQUISA,Orientações de Iniciação Científica,Bolsistas e voluntários de IC orientados com início dentro da janela.,0.4,1,bolsistas-de-iniciacao-cientifica,LOG1P
+5,PESQ_GRUPO,PESQUISA,Liderança de grupo de pesquisa,Coordena ao menos um grupo de pesquisa consolidado.,0.15,1,grupos-de-pesquisa,LINEAR
+6,EXT_ACOES,EXTENSAO,Ações de extensão coordenadas,"Ações aprovadas/executadas na janela, ponderadas pelo tipo: Programa (ação integrada) = 3, Projeto = 2, Curso/Evento/Produto/Serviço = 1.",0.7,1,atividades-de-extensao,LOG1P
+7,EXT_DISCENTES,EXTENSAO,Discentes envolvidos na extensão,Total de discentes envolvidos nas ações coordenadas.,0.3,1,atividades-de-extensao,LOG1P
+8,DIG_PERFIL,DIGITAL,Perfil público no SIGAA,"Fração preenchida de 5 campos públicos: descrição, formação/atuação, áreas de interesse, link do Lattes e formação acadêmica cadastrada.",0.45,1,sigaa.ufrn.br/public/docente,FRACAO
+9,DIG_LATTES,DIGITAL,Lattes atualizado,"1 se o Lattes foi atualizado há até 6 meses, caindo linearmente até 0 aos 24 meses; 0 sem Lattes vinculado.",0.45,1,sigaa.ufrn.br/public/docente,FRACAO
+10,DIG_CANAIS,DIGITAL,Canais públicos declarados,"Declara no SIGAA/Lattes ao menos um canal público (GitHub, YouTube ou página pessoal). Não mede popularidade.",0.1,1,sigaa.ufrn.br/public/docente,LINEAR

@@ -1,0 +1,42 @@
+{
+  "gerado_em": "2026-12-01T20:24:26+00:00",
+  "periodos": [
+    20231,
+    20232,
+    20241,
+    20242,
+    20251,
+    20252
+  ],
+  "arquivos": {
+    "docentes/docentes.csv": "31d511fdf968093f41cc826b04d1d222c895f46420e4a4404db8f4e44810d1d6",
+    "pessoas/servidores.csv": "77414b2f7c6be6784e741eb08e94c64d3de51896097e6bdc44007378dec30907",
+    "unidades/unidades.csv": "e5c824c308bb824901bc8247fe8f3a13cf74220fd47e4e7a4eb07bd2b7f3bc1a",
+    "unidades-academicas/unidadesacademica.csv": "e2d5be7e1ed606aae9b7c7bddc38dc578f27ffb3afba4dbf61859b0f35e1b2e8",
+    "avaliacoes-de-docencia/avaliacaodocencia.csv": "33b53e85275bcdac78d77034adc42b7d2a1f1d219ff09699aec7c3d4dabf15dc",
+    "pesquisadores/pesquisadores.csv": "65213d51b0d9310eaf4cab4acd9e1fe3bcfc421d31e0200b85b93ec0e6cb618a",
+    "bolsistas-de-iniciacao-cientifica/bolsistas-iniciacao-cientificia.csv": "939292c910489c1e4820dd9705344c624d72e29138c5e5743533d5e872c09b2d",
+    "grupos-de-pesquisa/grupos-de-pesquisa.csv": "f62c8f4fdff719641893ad46dfc555480b5becdd3f5c42ae3a015ddf39491c03",
+    "projetos-de-ensino/projetoensino.csv": "bbbe562f8ec70f1a07f026d001a9fce465129213035db01f88048b45d3ffb0ad",
+    "atividades-de-extensao/atividades-extensao.csv": "3ee0693c924d49ce2ea4638356572275097e39f5bef6126f229cb8ec7dbadb7d",
+    "ausencias/ausencias.csv": "6db723af81bf36d9c5ccdbccba7a030fd33d619fbe901f8c415d06904064c927",
+    "ausencias/ausencias-servidores-2025.csv": "3badff7f242bcf16d74d4dee5e23cf1d85743e22cc2eb02dda85fe9d4dd90e07",
+    "ausencias/ausencias-servidores-2026.csv": "3d933beb54e000facacd32713f849c72415a36a0e04beeb04ce7b460a178144e",
+    "funcoes/funcoes-gratificadas.csv": "efcdac9bb3e1fe52717a5fdbf337e583149d430a6939d893f3b832f6ba0a1787",
+    "componentes-curriculares/componentes-curriculares-presenciais.csv": "f53b347ff25ecf983d0f45a21a1a72034451db6b5a1d8bb79cf539e3df98128a",
+    "componentes-curriculares/componentes-curriculares-semi-presenciais.csv": "8fea46968c3a9ec5a5c1456a50dd17537fa8d90cb664ba3923e4d5f627faf87b",
+    "componentes-curriculares/componentes-curriculares-ead.csv": "2f90e95e4a529f9eaa15766c82c8d7a6cc0be5ae86f6827a8ac3e1343f35b4e8",
+    "turmas/turmas-2023.1.csv": "c5f6c681b0b423a48aa16f70ef6f49d09928e6395d229b1e961db9eddf417067",
+    "turmas/turmas-2023.2.csv": "0c0979bcc787fe1ef8eae55cd35c43ef2c74fb1c7316823659453dd3d79c99ff",
+    "turmas/turmas-2024-1.csv": "560b3d16979c1915dfe6d0da708674f973098099e69dfcc9ea9ce359d1988947",
+    "turmas/turmas-2024-2.csv": "7553b943f5d65c7d969517248bbdfc6091fd61671d01655fddc2d350ddb1b81a",
+    "turmas/turmas-2025-1.csv": "6216092ade04cfa29b8a5fd9d5b7e013e01a1fc09f31ea656365dc40f1b9e427",
+    "turmas/turmas-2025-2.csv": "323ee0c8d85b7eda347d2816fbbc54f77dd7e2306764143b42cb85dec0f3b228",
+    "matriculas-componentes/matriculas-2023.1.csv": "ab913007098d5bf08ef5e63a54c6e76f7154ad79d53aabc509540b68fd84428a",
+    "matriculas-componentes/matriculas-2023.2.csv": "287264228ca32ea31e546f93a17469cca5383bf4049905668f41a6e3ac1999e1",
+    "matriculas-componentes/matriculas-2024.1.csv": "831cf8fd3a919bce0e36519f76d6f765a820d2f313d1eb3f885e80df0dd0c20e",
+    "matriculas-componentes/matriculas-2024.2.csv": "80fb1656e6983efc42677686dd8b2947704066b1257f4d51e6beac6bcd1cf2f7",
+    "matriculas-componentes/matriculas-2025.1.csv": "423bf76835cb97b635a196709e5ccd92d16909984b6fff62045fcb60f7e9906b",
+    "matriculas-componentes/matriculas-2025.2.csv": "20357a920eb44dfbc19cd40d79bd62a1f7020a76d8dc0ffaac215446b51a20bb"
+  }
+}

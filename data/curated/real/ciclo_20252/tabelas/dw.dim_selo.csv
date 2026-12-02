@@ -1,0 +1,9 @@
+sk_selo,codigo,nome,criterio,icone
+1,DESTAQUE_ENSINO,Destaque em Ensino,Nota de Ensino >= 90 com ao menos 30 discentes nas turmas avaliadas.,book
+2,DESTAQUE_PESQUISA,Destaque em Pesquisa,Nota de Pesquisa >= 90.,flask
+3,DESTAQUE_EXTENSAO,Destaque em Extensão,Nota de Extensão >= 90.,handshake
+4,TRIPE_UNIVERSITARIO,Tripé Universitário,"Ensino, Pesquisa e Extensão, todas >= 60 (indissociabilidade).",triangle
+5,FORMADOR_CIENTISTAS,Formador de Cientistas,>= 5 orientações de Iniciação Científica na janela.,graduation-cap
+6,PERFIL_TRANSPARENTE,Perfil Transparente,Perfil SIGAA 100% preenchido e Lattes atualizado há até 6 meses.,eye
+7,INGRESSO_RECENTE,Ingresso Recente,Admitido há menos de 2 anos: histórico ainda curto.,sprout
+8,GESTAO,Direção/Chefia,Exerceu direção ou chefia por >= 180 dias na janela: carga didática não é cobrada e o score recebe +5 pontos (teto 100).,briefcase
