@@ -23,4 +23,4 @@ services:
     staticPublishPath: web/out
     envVars:
       - key: NODE_VERSION
-        value: 20.19.2
+        value: 24.23.0

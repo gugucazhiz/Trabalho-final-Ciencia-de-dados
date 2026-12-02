@@ -24,7 +24,11 @@ function cicloMaisRecente(fonte) {
 function gerarDoRankingPublico() {
   const { metadados, docentes } = JSON.parse(gunzipSync(readFileSync(rankingApi)).toString("utf-8"));
   mkdirSync(join(destino, "docentes"), { recursive: true });
-  const resumo = docentes.map(({ componentes: _componentes, ...d }) => d);
+  const resumo = docentes.map((d) => {
+    const copia = { ...d };
+    delete copia.componentes; // a decomposição fica só no arquivo de cada docente
+    return copia;
+  });
   writeFileSync(join(destino, "ranking_resumo.json"), JSON.stringify({ metadados, docentes: resumo }));
   for (const d of docentes) writeFileSync(join(destino, "docentes", `${d.siape}.json`), JSON.stringify(d));
   console.log(`Dados gerados de ${rankingApi} (${docentes.length} docentes)`);
