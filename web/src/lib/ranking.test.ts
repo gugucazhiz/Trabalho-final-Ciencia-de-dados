@@ -115,3 +115,31 @@ test("limite do grupo volta da escala log", () => {
   assert.equal(limiteOriginal(Math.log1p(9), "LOG1P")?.toFixed(6), "9.000000");
   assert.equal(limiteOriginal(7, "LINEAR"), 7);
 });
+
+test("relatos: filtro de aprovação, disciplina e ordenação por taxa", () => {
+  const a = doc({ siape: "1", nome: "Ana", score: 90 });
+  const b = doc({ siape: "2", nome: "Bia", score: 80 });
+  const c = doc({ siape: "3", nome: "Caio", score: 70 });
+  const relatos = new Map([
+    ["1", { aprovados: 1, reprovados: 3, total: 4, taxa_aprovacao: 25 }],
+    ["2", { aprovados: 9, reprovados: 1, total: 10, taxa_aprovacao: 90 }],
+  ]);
+  const ctx = { relatos };
+  const nomes = (l: Docente[]) => l.map((d) => d.nome);
+  assert.deepEqual(nomes(filtrar([a, b, c], { ...FILTROS_PADRAO, aprovacao: "com" }, ctx)), ["Ana", "Bia"]);
+  assert.deepEqual(nomes(filtrar([a, b, c], { ...FILTROS_PADRAO, aprovacao: "min:70" }, ctx)), ["Bia"]);
+  assert.deepEqual(nomes(filtrar([a, b, c], { ...FILTROS_PADRAO, aprovacao: "max:50" }, ctx)), ["Ana"]);
+  // sem relatos carregados, o filtro não esconde ninguém
+  assert.equal(filtrar([a, b, c], { ...FILTROS_PADRAO, aprovacao: "min:70" }).length, 3);
+  // ordenação pela taxa relatada: quem não tem relatos vai para o fim
+  assert.deepEqual(nomes(filtrar([a, b, c], { ...FILTROS_PADRAO, ordenar: "aprovacao" }, ctx)), ["Bia", "Ana", "Caio"]);
+  // disciplina
+  const disc = { ...ctx, siapesDisciplina: new Set(["3"]) };
+  assert.deepEqual(nomes(filtrar([a, b, c], { ...FILTROS_PADRAO, disciplina: "99" }, disc)), ["Caio"]);
+});
+
+test("relatos: filtros vão e voltam da URL", () => {
+  const f = { ...FILTROS_PADRAO, aprovacao: "min:70", disciplina: "12345", ordenar: "aprovacao" as const };
+  assert.deepEqual(filtrosDaUrl(urlDosFiltros(f, null)).filtros, f);
+  assert.equal(filtrosDaUrl("?ap=lixo").filtros.aprovacao, "");
+});

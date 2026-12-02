@@ -2,13 +2,14 @@
 
 import { useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
 import {
-  FILTROS_PADRAO, NOME_DIMENSAO, filtrar, filtrosDaUrl, opcoesCentros, opcoesUnidades, posicoesNaLista, urlDosFiltros,
+  FILTROS_PADRAO, NOME_ORDENACAO, filtrar, filtrosDaUrl, opcoesCentros, opcoesUnidades, posicoesNaLista, urlDosFiltros,
   type Filtros,
 } from "@/lib/ranking";
-import type { Resumo } from "@/lib/tipos";
+import { obterDisciplina, resumoRelatos } from "@/lib/api";
+import type { Agregado, OpcaoDisciplina, Resumo } from "@/lib/tipos";
 import { CartaoDocente } from "./CartaoDocente";
 import { TituloEntreFiletes } from "./Editorial";
-import { BarraFiltros } from "./Filtros";
+import { BarraFiltros, type EstadoRelatos } from "./Filtros";
 import { ModalCalculo } from "./ModalCalculo";
 import { PainelResumo } from "./PainelResumo";
 
@@ -20,6 +21,30 @@ export function RankingApp() {
   const [filtros, setFiltros] = useState<Filtros>(FILTROS_PADRAO);
   const [aberto, setAberto] = useState<string | null>(null);
   const [limite, setLimite] = useState(PAGINA);
+  // relatos de estudantes (API): não entram no score, só filtram e ordenam
+  const [relatos, setRelatos] = useState<Map<string, Agregado> | undefined>(undefined);
+  const [estadoRelatos, setEstadoRelatos] = useState<EstadoRelatos>("carregando");
+  const [versaoRelatos, setVersaoRelatos] = useState(0);
+  const [disciplina, setDisciplina] = useState<{ id: string; rotulo: string; siapes?: Set<string> } | null>(null);
+
+  useEffect(() => {
+    const ctrl = new AbortController();
+    resumoRelatos(ctrl.signal)
+      .then((r) => { setRelatos(new Map(Object.entries(r))); setEstadoRelatos("ok"); })
+      .catch(() => { if (!ctrl.signal.aborted) setEstadoRelatos("indisponivel"); });
+    return () => ctrl.abort();
+  }, [versaoRelatos]);
+
+  // disciplina vinda da URL (?disc=): busca o nome e os docentes que a lecionaram
+  const idDisciplina = filtros.disciplina;
+  useEffect(() => {
+    if (!idDisciplina || disciplina?.id === idDisciplina && disciplina.siapes) return;
+    const ctrl = new AbortController();
+    obterDisciplina(idDisciplina, ctrl.signal)
+      .then((d) => setDisciplina({ id: d.id, rotulo: [d.codigo, d.nome].filter(Boolean).join(" · "), siapes: new Set(d.siapes) }))
+      .catch(() => { if (!ctrl.signal.aborted) setDisciplina({ id: idDisciplina, rotulo: `Disciplina ${idDisciplina} (indisponível)` }); });
+    return () => ctrl.abort();
+  }, [idDisciplina, disciplina]);
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -62,8 +87,10 @@ export function RankingApp() {
   const filtrosEfetivos = useMemo(() => ({ ...filtros, busca: buscaAdiada }), [filtros, buscaAdiada]);
 
   const docentes = dados?.docentes;
-  const lista = useMemo(() => (docentes ? filtrar(docentes, filtrosEfetivos) : []), [docentes, filtrosEfetivos]);
-  const posicoes = useMemo(() => posicoesNaLista(lista, filtros.ordenar), [lista, filtros.ordenar]);
+  const siapesDisciplina = filtros.disciplina && disciplina?.id === filtros.disciplina ? disciplina.siapes : undefined;
+  const ctx = useMemo(() => ({ relatos, siapesDisciplina }), [relatos, siapesDisciplina]);
+  const lista = useMemo(() => (docentes ? filtrar(docentes, filtrosEfetivos, ctx) : []), [docentes, filtrosEfetivos, ctx]);
+  const posicoes = useMemo(() => posicoesNaLista(lista, filtros.ordenar, ctx), [lista, filtros.ordenar, ctx]);
   const centros = useMemo(() => (docentes ? opcoesCentros(docentes) : []), [docentes]);
   const unidades = useMemo(() => (docentes ? opcoesUnidades(docentes, filtros.centro) : []), [docentes, filtros.centro]);
   const catalogoSelos = useMemo(() => new Map((dados?.metadados.selos ?? []).map((s) => [s.codigo, s])), [dados]);
@@ -91,7 +118,12 @@ export function RankingApp() {
 
   const m = dados.metadados;
   const visiveis = lista.slice(0, limite);
-  const filtrado = !!(filtros.busca || filtros.centro || filtros.unidade || filtros.etiqueta || filtros.estrelas.length);
+  const filtrado = !!(filtros.busca || filtros.centro || filtros.unidade || filtros.etiqueta || filtros.estrelas.length ||
+    filtros.aprovacao || filtros.disciplina);
+  const escolherDisciplina = (op: OpcaoDisciplina | null) => {
+    setDisciplina(op ? { id: op.id, rotulo: [op.codigo, op.nome].filter(Boolean).join(" · ") } : null);
+    mudar({ disciplina: op?.id ?? "" });
+  };
   return (
     <div className="grid gap-10">
       <PainelResumo
@@ -108,18 +140,21 @@ export function RankingApp() {
         centros={centros}
         unidades={unidades}
         selos={m.selos}
+        disciplinaRotulo={filtros.disciplina ? (disciplina?.rotulo ?? "Carregando disciplina…") : null}
+        estadoRelatos={estadoRelatos}
         onMudar={mudar}
-        onLimpar={() => mudar(FILTROS_PADRAO)}
+        onEscolherDisciplina={escolherDisciplina}
+        onLimpar={() => { setDisciplina(null); mudar(FILTROS_PADRAO); }}
       />
 
       <section aria-labelledby="docentes" className="grid gap-6">
         <TituloEntreFiletes
           id="docentes"
-          titulo={`Os docentes · por ${filtros.ordenar === "score" ? "nota geral" : NOME_DIMENSAO[filtros.ordenar]}`}
+          titulo={`Os docentes · por ${NOME_ORDENACAO[filtros.ordenar].toLowerCase()}`}
           legenda={
             lista.length === 0
               ? "Nenhum docente encontrado com esses filtros."
-              : `${lista.length.toLocaleString("pt-BR")} docentes${filtros.estrelas.length > 0 ? ` · ${[...filtros.estrelas].sort().reverse().join(", ")} estrelas` : ""}.`
+              : `${lista.length.toLocaleString("pt-BR")} docentes${filtros.estrelas.length > 0 ? ` · ${[...filtros.estrelas].sort().reverse().join(", ")} estrelas` : ""}${filtros.disciplina && disciplina ? ` · lecionaram ${disciplina.rotulo}` : ""}.`
           }
         />
 
@@ -127,7 +162,8 @@ export function RankingApp() {
           {visiveis.map((d) => (
             <li key={d.siape} className="contents">
               <CartaoDocente d={d} ordenar={filtros.ordenar} posicaoLista={posicoes.get(d.siape)}
-                tamanhoDepartamento={tamanhoUnidade.get(d.unidade.id)} catalogoSelos={catalogoSelos} onAbrir={abrir} />
+                tamanhoDepartamento={tamanhoUnidade.get(d.unidade.id)} catalogoSelos={catalogoSelos} onAbrir={abrir}
+                relatos={estadoRelatos === "ok" ? (relatos?.get(d.siape) ?? null) : undefined} />
             </li>
           ))}
         </ol>
@@ -149,7 +185,8 @@ export function RankingApp() {
       </section>
 
       {aberto && (
-        <ModalCalculo key={aberto} siape={aberto} metadados={m} catalogoSelos={catalogoSelos} onFechar={() => abrir(null)} />
+        <ModalCalculo key={aberto} siape={aberto} metadados={m} catalogoSelos={catalogoSelos} onFechar={() => abrir(null)}
+          onRelatoAlterado={() => setVersaoRelatos((v) => v + 1)} />
       )}
     </div>
   );

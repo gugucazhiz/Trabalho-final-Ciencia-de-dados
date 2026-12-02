@@ -95,3 +95,19 @@ export type Metadados = {
 };
 
 export type Resumo = { metadados: Metadados; docentes: Docente[] };
+
+// ---------- relatos de aprovação (API; não entram no score) ----------
+export type Resultado = "APROVADO" | "REPROVADO";
+export type Agregado = { aprovados: number; reprovados: number; total: number; taxa_aprovacao: number | null };
+export type Disciplina = {
+  id: string;
+  codigo: string | null;
+  nome: string;
+  nivel: string | null;
+  periodos: string[];
+  turmas: number;
+  relatos: Agregado;
+  meu_relato: Resultado | null;
+};
+export type DisciplinasDoDocente = { siape: string; relatos_disponiveis: boolean; geral: Agregado; disciplinas: Disciplina[] };
+export type OpcaoDisciplina = { id: string; codigo: string | null; nome: string; docentes: number };

@@ -11,7 +11,8 @@ base curada (`data/curated/`), curadoria (`etl/curadoria/`) e caches do SIGAA (`
 | `etl/` | Pipeline Python: download do dados.ufrn.br, ligação de identidades, indicadores, score, curadoria. Ver `etl/README.md` |
 | `etl/curadoria/` | Decisões de vínculo já tomadas (manuais e confirmadas pelo SIGAA). **Versionar e não apagar** |
 | `web/` | Site Next.js. Ver `web/README.md` |
-| `api/` | API REST (FastAPI, somente leitura) sobre o ranking público. Ver `api/README.md` |
+| `api/` | API REST (FastAPI) do ranking e dos relatos de aprovação (Postgres/Supabase). Ver `api/README.md` |
+| `rankingapp/` | App Flutter (versão mobile, mesmo visual do site). Ver `rankingapp/README.md` |
 | `render.yaml` | Deploy no Render da API e do site estático (New → Blueprint) |
 | `data/raw/real/sigaa_perfis/` | Cache dos perfis públicos do SIGAA (só os campos de transparência). Evita repetir uma coleta de ~1 h |
 

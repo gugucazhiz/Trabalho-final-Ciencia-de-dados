@@ -27,6 +27,7 @@ python -m pytest          # regras de negócio, cenários plantados e contrato C
 | `ranking_publico.json` | Documento completo: ranking, notas, selos e decomposição de cada nota (download/auditoria) |
 | `web/ranking_resumo.json` | Índice leve para a aplicação web (sem decomposição) |
 | `web/docentes/<siape>.json` | Detalhe de um docente com a decomposição, carregado sob demanda |
+| `disciplinas.json` | Disciplinas que cada docente lecionou na janela (`turmas` + `componentes-curriculares`), para os relatos de aprovação dos estudantes. Não entra no score |
 | `relatorio_qualidade.json` | Taxas de vínculo por dataset, pendências por motivo, flags e distribuição das notas |
 
 ## Módulos
@@ -42,6 +43,7 @@ python -m pytest          # regras de negócio, cenários plantados e contrato C
 | `score.py` | Winsorização, Min-Max por grupo, pesos, estrelas, selos e confiança |
 | `digital.py` | Coletor e parser da página pública do SIGAA (minimização LGPD) |
 | `simulador.py` | Gera um portal sintético com casos difíceis plantados |
+| `disciplinas.py` | Disciplinas lecionadas por docente (lista para os relatos de aprovação) |
 | `saida.py` / `pipeline.py` | SCD2, montagem das tabelas e orquestração |
 
 ## Curadoria

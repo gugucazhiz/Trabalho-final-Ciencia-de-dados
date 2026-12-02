@@ -17,6 +17,7 @@ import numpy as np
 import pandas as pd
 
 from . import curadoria as cur
+from . import disciplinas as dsc
 from . import digital as dig
 from . import identidade as idt
 from . import indicadores as ind
@@ -316,6 +317,10 @@ def executar(ins: Insumos, periodos: list[int], destino: Path, perfis: pd.DataFr
     doc_publico = json_publico(r, componentes, sel, metadados)
     escrever_json(doc_publico, destino / "ranking_publico.json")
     escrever_json_web(doc_publico, destino)
+    # Disciplinas lecionadas (só para os relatos de aprovação dos estudantes; não entram no score)
+    disc = dsc.disciplinas_por_docente(turmas, dsc.ler_componentes(ins.arquivos.get("componentes")), set(universo["siape"]))
+    escrever_json(disc, destino / "disciplinas.json")
+    log(f"Disciplinas: {sum(len(v) for v in disc.values())} pares docente-disciplina de {len(disc)} docentes")
     (destino / "relatorio_qualidade.json").write_text(
         json.dumps(_limpar_json(qualidade), ensure_ascii=False, indent=2, default=str), encoding="utf-8")
     if gerar_revisao:

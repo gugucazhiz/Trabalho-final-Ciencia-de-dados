@@ -312,7 +312,21 @@ export default async function Metodologia() {
         </ul>
       </Secao>
 
-      <Secao id="limitacoes" n="VIII" titulo="Limitações">
+      <Secao id="relatos" n="VIII" titulo="Relatos de estudantes (fora da nota)">
+        <p>
+          No cartão de cada docente, estudantes podem relatar, de forma anônima, se foram <strong>aprovados ou reprovados</strong> numa
+          disciplina que o docente lecionou na janela do ranking (a lista vem do dataset <code className="maquina">turmas</code>).
+          Os relatos <strong>não entram na nota nem nas estrelas</strong>: servem só para consulta e para filtrar a lista por taxa de
+          aprovação relatada ou por disciplina.
+        </p>
+        <p className="text-[15px] text-ink-2">
+          Não há login: cada navegador ou celular guarda um código aleatório, e o servidor só armazena o hash dele, para que a pessoa possa
+          trocar ou desfazer o próprio relato (um por disciplina). Há limite de envios por hora. Os relatos não são verificados, e a taxa
+          aparece sempre junto com o número de relatos que a sustenta.
+        </p>
+      </Secao>
+
+      <Secao id="limitacoes" n="IX" titulo="Limitações">
         <ul className="grid gap-2">
           <li>— O ranking mede só o que está em dados abertos. Publicações e orientações de pós-graduação têm dados no portal apenas até 2020 e não entram.</li>
           <li>— A pesquisa usa a contagem atual de projetos por pesquisador, porque o portal não publica o coordenador de cada projeto.</li>
@@ -322,7 +336,7 @@ export default async function Metodologia() {
         </ul>
       </Secao>
 
-      <Secao id="privacidade" n="IX" icone={<Pergaminho width={34} height={34} />} titulo="Privacidade">
+      <Secao id="privacidade" n="X" icone={<Pergaminho width={34} height={34} />} titulo="Privacidade">
         <p>
           São usados apenas dados funcionais que a UFRN já publica. A página pública do SIGAA traz o currículo Lattes completo,
           mas só guardamos quais campos estão preenchidos, o link e a data de atualização do Lattes, e links que o próprio

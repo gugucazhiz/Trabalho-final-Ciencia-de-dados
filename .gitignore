@@ -6,6 +6,9 @@
 !/data/raw/real/sigaa_perfis/
 !/data/raw/real/sigaa_paginas/
 
+.env
+./env
+
 # Cópias da planilha geradas quando a original está aberta
 revisao_pendencias_*.xlsx
 /entrega/*.zip
@@ -21,3 +24,8 @@ __pycache__/
 /web/.next/
 /web/public/data/
 *.tsbuildinfo
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example

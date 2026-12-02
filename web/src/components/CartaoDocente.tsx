@@ -1,5 +1,5 @@
-import { fmt1, nomeUnidade, NOME_DIMENSAO, type Ordenacao } from "@/lib/ranking";
-import type { Docente, Selo } from "@/lib/tipos";
+import { fmt1, nomeUnidade, NOME_ORDENACAO, type Ordenacao } from "@/lib/ranking";
+import type { Agregado, Docente, Selo } from "@/lib/tipos";
 import { BarrasDimensao } from "./BarrasDimensao";
 import { numeroEdicao, ordinal } from "./Editorial";
 import { Estrelas, RotuloEstrelas } from "./Estrelas";
@@ -13,6 +13,7 @@ export function CartaoDocente({
   tamanhoDepartamento,
   catalogoSelos,
   onAbrir,
+  relatos,
 }: {
   d: Docente;
   ordenar: Ordenacao;
@@ -20,6 +21,7 @@ export function CartaoDocente({
   tamanhoDepartamento: number | undefined;
   catalogoSelos: Map<string, Selo>;
   onAbrir: (siape: string) => void;
+  relatos: Agregado | null | undefined; // undefined = ainda carregando / API fora
 }) {
   const porDimensao = ordenar !== "score";
   const posicao = porDimensao ? posicaoLista : d.posicao_geral;
@@ -32,8 +34,8 @@ export function CartaoDocente({
       <header className="grid gap-2.5">
         {d.elegivel ? (
           <p className="maquina flex flex-wrap items-baseline justify-between gap-x-3 text-[12px]">
-            <span className="font-bold tracking-wider" aria-label={posicao ? `Posição ${posicao}${porDimensao ? ` em ${NOME_DIMENSAO[ordenar]}` : " geral"}` : "Sem posição"}>
-              Nº {numeroEdicao(posicao)}{porDimensao && <span className="font-normal"> · em {NOME_DIMENSAO[ordenar]}</span>}
+            <span className="font-bold tracking-wider" aria-label={posicao ? `Posição ${posicao}${porDimensao ? ` em ${NOME_ORDENACAO[ordenar]}` : " geral"}` : "Sem posição"}>
+              Nº {numeroEdicao(posicao)}{porDimensao && <span className="font-normal"> · em {NOME_ORDENACAO[ordenar]}</span>}
             </span>
             {d.posicao_unidade != null && (
               <span className="text-ink-2">
@@ -70,10 +72,20 @@ export function CartaoDocente({
         </div>
       </div>
 
-      <BarrasDimensao notas={d.notas} destaque={porDimensao ? ordenar : null} />
+      <BarrasDimensao notas={d.notas} destaque={porDimensao && ordenar !== "aprovacao" ? ordenar : null} />
 
       <ListaSelos codigos={d.selos} catalogo={catalogoSelos} gestao={d.flags.flag_cargo_gestao} />
       <ListaFlags flags={d.flags} />
+
+      {relatos !== undefined && (
+        <p className="maquina flex flex-wrap items-baseline gap-x-1.5 border-t border-dotted border-ink-2 pt-2 text-[12px] text-ink-2"
+          title="Relatos anônimos de estudantes. Não entram na nota.">
+          <span className="rotulo text-[10.5px] text-ink">Relatos de estudantes:</span>
+          {relatos && relatos.total > 0
+            ? <><strong className="text-ink">{fmt1(relatos.taxa_aprovacao)}% aprovação</strong> · {relatos.total} relato{relatos.total === 1 ? "" : "s"}</>
+            : <i>nenhum ainda</i>}
+        </p>
+      )}
 
       <button
         type="button"

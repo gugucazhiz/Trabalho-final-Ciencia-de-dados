@@ -41,6 +41,8 @@ class Base:
     docentes: list[dict]
     por_siape: dict[str, dict] = field(default_factory=dict)
     busca: dict[str, str] = field(default_factory=dict)  # siape -> nome sem acento
+    disciplinas: dict[str, list[dict]] = field(default_factory=dict)  # siape -> disciplinas lecionadas
+    componentes: dict[str, dict] = field(default_factory=dict)  # id -> {id, codigo, nome, siapes}
 
     @classmethod
     def carregar(cls, diretorio: Path | None = None) -> "Base":
@@ -49,6 +51,17 @@ class Base:
         base = cls(metadados=doc["metadados"], docentes=doc["docentes"])
         base.por_siape = {d["siape"]: d for d in base.docentes}
         base.busca = {d["siape"]: sem_acento(d["nome"]) for d in base.docentes}
+        try:
+            base.disciplinas = _ler_json(_achar(diretorio, "disciplinas.json"))
+        except FileNotFoundError:
+            base.disciplinas = {}
+        for siape, lista in base.disciplinas.items():
+            for disc in lista:
+                c = base.componentes.setdefault(disc["id"], {
+                    "id": disc["id"], "codigo": disc["codigo"], "nome": disc["nome"], "siapes": set(),
+                    "_busca": sem_acento(f"{disc['codigo'] or ''} {disc['nome']}"),
+                })
+                c["siapes"].add(siape)
         return base
 
 

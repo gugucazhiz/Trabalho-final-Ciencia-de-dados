@@ -13,6 +13,12 @@ services:
         value: 3.13.5
       - key: CORS_ORIGINS
         value: "*"
+      # Postgres do Supabase para os relatos (URI do "Session pooler"; o Render não alcança o host IPv6 direto)
+      - key: DATABASE_URL
+        sync: false
+      # Sal secreto dos hashes de dispositivo e IP dos relatos
+      - key: RELATOS_SAL
+        generateValue: true
 
   # Site estático (Next.js export). Sem data/ no Git, o prebuild gera public/data
   # a partir do mesmo api/dados/ranking_publico.json.gz que a API serve.

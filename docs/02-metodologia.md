@@ -178,6 +178,15 @@ Os nomes são comparados sem acento e sem pontuação. JR vira JUNIOR, mas **suf
 
 **Homônimos**, contados entre todos os servidores (inclusive técnicos e aposentados), nunca são resolvidos só pelo nome. **Semelhanças aproximadas** (erros de digitação) não pontuam: vão para `core.vinculo_pendente` até a confirmação pelo SIGAA ou uma curadoria humana, que grava a correção em `etl/curadoria/vinculos_manuais.csv`. A decisão humana sempre prevalece sobre a automática. A taxa de vínculo de cada dataset é publicada no relatório de qualidade.
 
+## 8.1 Relatos de estudantes (fora da nota)
+
+Estudantes podem relatar, de forma anônima, se foram aprovados ou reprovados numa disciplina que o docente lecionou na janela (a lista de disciplinas vem de `turmas` + `componentes-curriculares`, gerada pelo ETL em `disciplinas.json`). Os relatos ficam num banco Postgres (Supabase) atrás da API.
+
+- **Não entram no score, nas estrelas nem nos selos.** Servem só para consulta e para filtrar ou ordenar a lista pela taxa de aprovação relatada ou pela disciplina lecionada.
+- **Anônimos e não verificados.** Não há login. Cada navegador ou app gera um UUID aleatório; o servidor guarda só o hash dele (com sal secreto), para que a pessoa possa trocar ou desfazer o próprio relato. Um relato por dispositivo, docente e disciplina.
+- **Limite de envios:** 20 por hora por dispositivo e 30 por hora por IP (o IP também só é guardado como hash).
+- A taxa aparece sempre junto do número de relatos que a sustenta.
+
 ## 9. Privacidade (LGPD)
 
 - **Dados funcionais.** São usados só dados funcionais de servidores públicos que a própria UFRN já publica.

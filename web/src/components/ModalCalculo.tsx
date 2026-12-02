@@ -7,6 +7,7 @@ import { Amostra, CLASSE_COR, HACHURA } from "./BarrasDimensao";
 import { numeroEdicao, ordinal } from "./Editorial";
 import { Estrelas } from "./Estrelas";
 import { IconeSaida, IconeX } from "./Icones";
+import { RelatosDocente } from "./RelatosDocente";
 import { explicacaoFlags, ListaFlags, ListaSelos } from "./Selos";
 
 const DEC2 = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 2, minimumFractionDigits: 2 });
@@ -37,18 +38,20 @@ const NIVEL: Record<string, string> = {
   INSTITUICAO: "toda a UFRN (unidade sem centro identificado ou muito pequena)",
 };
 
-const ROMANO = ["I", "II", "III"];
+const ROMANO = ["I", "II", "III", "IV"];
 
 export function ModalCalculo({
   siape,
   metadados,
   catalogoSelos,
   onFechar,
+  onRelatoAlterado,
 }: {
   siape: string;
   metadados: Metadados;
   catalogoSelos: Map<string, Selo>;
   onFechar: () => void;
+  onRelatoAlterado: () => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const [estado, setEstado] = useState<{ siape: string; doc?: DocenteDetalhe; erro?: string } | null>(null);
@@ -113,6 +116,16 @@ export function ModalCalculo({
           </div>
         )}
         {doc && <Conteudo doc={doc} metadados={metadados} indicadores={indicadores} catalogoSelos={catalogoSelos} />}
+        {doc && (
+          <section aria-labelledby="h-relatos" className="mx-5 mb-8 grid gap-3 border-t-2 border-hair pt-8 sm:mx-8">
+            <TituloParte n={4} id="h-relatos">Relatos de estudantes</TituloParte>
+            <p className="text-[15px] leading-relaxed text-ink-2">
+              Aprovação e reprovação contadas por quem cursou disciplinas com este docente. Ficam à parte: <strong>não
+              mudam a nota acima</strong>, só ajudam quem está escolhendo turma.
+            </p>
+            <RelatosDocente siape={doc.siape} onAlterado={onRelatoAlterado} />
+          </section>
+        )}
       </div>
     </dialog>
   );
